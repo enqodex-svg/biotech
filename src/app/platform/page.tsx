@@ -11,6 +11,8 @@ export default function PlatformPage() {
   const modules = [
     { title: "History timeline", text: "Foundational discoveries and recent milestones in the life sciences.", href: "/history/", icon: "◷" },
     { title: "Clinical trial tracker", text: "Keep local notes on studies you are researching; not a registry.", href: "/trials/", icon: "⚕" },
+    { title: "Research digest", text: "Approved records with automated extractive summaries.", href: "/digest/", icon: "▤" },
+    { title: "Research operations", text: "Pipeline, review queue, and publication gate.", href: "/research-ops/", icon: "⚙" },
     { title: "Institution directory", text: "A starter directory of institutions and registries for exploration.", href: "/institutions/", icon: "⌂" },
     { title: "Learning paths", text: "Suggested sequences by level and goal.", href: "/paths/", icon: "◈" },
     { title: "AI biology tutor", text: "Local retrieval over lessons, terms, and research notes.", href: "/tutor/", icon: "✦" },

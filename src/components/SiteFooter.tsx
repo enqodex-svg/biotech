@@ -13,6 +13,8 @@ const groups = [
     title: "Explore",
     links: [
       ["Research hub", "/research/"],
+      ["Research digest", "/digest/"],
+      ["Research operations", "/research-ops/"],
       ["Simulations", "/simulations/"],
       ["Anatomy explorer", "/anatomy/"],
     ],

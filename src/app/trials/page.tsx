@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { TrialTracker } from "@/components/TrialTracker";
+import { TrialSnapshot } from "@/components/TrialSnapshot";
 
 export const metadata: Metadata = {
   title: "Clinical trial tracker",
-  description: "A local, browser-based study tracker for organizing research records and notes.",
+  description: "ClinicalTrials.gov snapshot plus a local browser-based study tracker for research notes.",
 };
 
 export default function TrialsPage() {
@@ -19,12 +20,13 @@ export default function TrialsPage() {
         <div className="disclaimer-box">
           <strong>Not a registry and not medical advice</strong>
           <p className="mt-1 text-sm">
-            This tool is a personal note-taking aid. Verify trial details with the official registry
-            (for example ClinicalTrials.gov) and discuss participation with a qualified clinical
-            team. Listing or adding a record does not mean a study is available, appropriate, or
-            proven.
+            This tool is a personal note-taking aid plus an automatically prepared registry snapshot.
+            Verify trial details with the official registry (for example ClinicalTrials.gov) and discuss
+            participation with a qualified clinical team. Listing or adding a record does not mean a
+            study is available, appropriate, or proven.
           </p>
         </div>
+        <TrialSnapshot />
         <div className="mt-6">
           <TrialTracker />
         </div>

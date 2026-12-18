@@ -48,3 +48,27 @@ and no intervention is presented as proven human immortality.
 - `npm start` uses `scripts/serve.py`, a small static server that returns the exported custom
   `404.html` for missing paths. `next start` is not used because the app is statically exported.
 - The interactive cell scene uses WebGL; if unavailable, the page still renders its fallback text.
+
+## Phase 3 research operations
+
+The research pipeline prepares candidates and a clinical-trial snapshot; it does not publish.
+
+```bash
+python3 scripts/research_pipeline.py --max-candidates 15 --max-trials 12
+python3 scripts/review.py list
+python3 scripts/review.py approve <candidate-id> --note "reviewed"
+python3 scripts/review.py reject <candidate-id> --note "not relevant"
+```
+
+The pipeline pulls Europe PMC metadata/abstracts and ClinicalTrials.gov records, strips HTML,
+deduplicates by DOI/PMID/title, creates extractive summaries (or marks metadata-only items), and
+writes `src/data/phase3_candidates.json`, `phase3_review_queue.json`, `phase3_trials.json`,
+`phase3_approved.json`, and `phase3_digest.json`. Approval is a human action; only approved records
+appear on `/digest/`. Trial records are registry snapshots, not recommendations.
+
+`.github/workflows/research-pipeline.yml` runs daily and on manual dispatch, then uploads the prepared
+records as an artifact. It does not commit or publish. Use the review CLI and a normal deploy when you
+approve new content.
+
+Pages: `/research-ops/`, `/digest/`, `/admin/review/` (noindex), and `/trials/` (registry snapshot plus
+local notes).

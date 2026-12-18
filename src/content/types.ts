@@ -137,3 +137,55 @@ export interface Institution {
   country: string;
   url: string;
 }
+
+export interface Phase3Candidate {
+  id: string;
+  title: string;
+  source: string;
+  source_type: "journal-article" | "preprint" | string;
+  peer_review_status: "peer_reviewed" | "not_verified" | "not_peer_reviewed" | string;
+  date: string;
+  doi: string;
+  pmid: string;
+  url: string;
+  summary: string;
+  summary_method: "abstract_extract" | "metadata_only" | string;
+  verification_status: string;
+  review_status: "pending" | "approved" | "rejected" | string;
+  evidence_label: string;
+  category: string;
+  relevance_query: string;
+  published_at: string;
+}
+
+export interface Phase3Batch {
+  generated_at: string;
+  run_id?: string;
+  count: number;
+  items: Phase3Candidate[];
+  errors?: string[];
+}
+
+export interface Phase3Trial {
+  nctId: string;
+  title: string;
+  status: string;
+  phase: string;
+  conditions: string[];
+  interventions: string[];
+  enrollment: number | null;
+  startDate: string;
+  studyType: string;
+  url: string;
+  source: string;
+  snapshotDate: string;
+  note: string;
+}
+
+export interface Phase3TrialBatch {
+  generated_at: string;
+  run_id: string;
+  count: number;
+  studies: Phase3Trial[];
+  errors?: string[];
+}
