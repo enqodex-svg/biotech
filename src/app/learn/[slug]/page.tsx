@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { lessons } from "@/content";
 import { LessonDiagram } from "@/components/LessonDiagram";
 import { LessonQuiz } from "@/components/LessonQuiz";
+import { LessonProgress } from "@/components/LessonProgress";
 import { EvidenceBadge } from "@/components/EvidenceBadge";
 
 export function generateStaticParams() {
@@ -48,6 +49,9 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
               <li>References</li>
               <li>Quiz</li>
             </ul>
+            <div className="mt-4 border-t border-white/10 pt-4">
+              <LessonProgress slug={lesson.slug} total={lessons.length} />
+            </div>
           </div>
         </div>
 

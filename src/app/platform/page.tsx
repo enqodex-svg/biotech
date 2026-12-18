@@ -4,7 +4,7 @@ import { anatomySystems, history, institutions, learningPaths, lessons, research
 
 export const metadata: Metadata = {
   title: "Platform",
-  description: "Explore the biotech and longevity platform: history, trials, institutions, paths, tutor, and admin overview.",
+  description: "Explore the biotech and longevity platform: history, trials, institutions, paths, learner dashboard, AI tutor, research tools, and admin overview.",
 };
 
 export default function PlatformPage() {
@@ -15,7 +15,9 @@ export default function PlatformPage() {
     { title: "Research operations", text: "Pipeline, review queue, and publication gate.", href: "/research-ops/", icon: "⚙" },
     { title: "Institution directory", text: "A starter directory of institutions and registries for exploration.", href: "/institutions/", icon: "⌂" },
     { title: "Learning paths", text: "Suggested sequences by level and goal.", href: "/paths/", icon: "◈" },
-    { title: "AI biology tutor", text: "Local retrieval over lessons, terms, and research notes.", href: "/tutor/", icon: "✦" },
+    { title: "Learner dashboard", text: "Short diagnostic, local progress, and a recommended route.", href: "/dashboard/", icon: "◎" },
+    { title: "AI biology tutor", text: "Grounded retrieval over lessons, terms, and research notes.", href: "/tutor/", icon: "✦" },
+    { title: "Advanced research tools", text: "Evidence filters, checklists, citation drafts, and CSV export.", href: "/research-tools/", icon: "⌗" },
     { title: "Admin overview", text: "Content inventory and platform status for maintainers.", href: "/admin/", icon: "☰" },
     { title: "Bookmarks", text: "Save pages for later in this browser.", href: "/bookmarks/", icon: "♢" },
   ];

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PathExplorer } from "@/components/PathExplorer";
 
 export const metadata: Metadata = {
@@ -16,6 +17,14 @@ export default function PathsPage() {
           Select a path by level and goal. Paths are suggested sequences, not requirements; use
           the lessons, simulations, encyclopedia, and research notes as needed.
         </p>
+        <div className="mt-4 flex flex-wrap gap-2">
+          <Link href="/dashboard/" className="btn btn-primary">
+            Take the 3-question diagnostic
+          </Link>
+          <Link href="/simulations/" className="btn btn-ghost">
+            Explore simulations
+          </Link>
+        </div>
         <div className="mt-6">
           <PathExplorer />
         </div>

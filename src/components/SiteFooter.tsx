@@ -22,6 +22,8 @@ const groups = [
   {
     title: "Tools",
     links: [
+      ["Learner dashboard", "/dashboard/"],
+      ["Advanced research tools", "/research-tools/"],
       ["Knowledge map", "/knowledge-map/"],
       ["Search", "/search/"],
       ["Platform", "/platform/"],

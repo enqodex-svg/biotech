@@ -114,6 +114,7 @@ export default function ResearchOpsPage() {
             <h2 className="text-xl">Try the output</h2>
             <div className="mt-2 flex flex-wrap gap-2">
               <Link className="btn btn-ghost" href="/digest/">Research digest</Link>
+              <Link className="btn btn-ghost" href="/research-tools/">Advanced research tools</Link>
               <Link className="btn btn-ghost" href="/trials/">Trial tracker</Link>
             </div>
             <p className="mt-3 text-sm">

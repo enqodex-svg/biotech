@@ -3,7 +3,7 @@ import { Tutor } from "@/components/Tutor";
 
 export const metadata: Metadata = {
   title: "AI biology tutor",
-  description: "A local retrieval tutor for biology concepts, using the site's educational content.",
+  description: "A conversational, retrieval-grounded AI biology tutor using the site's educational content and sources.",
 };
 
 export default function TutorPage() {
@@ -14,7 +14,8 @@ export default function TutorPage() {
         <h1 className="display mt-3 text-[clamp(2.4rem,6vw,5rem)]">Ask and follow the sources</h1>
         <p className="lead mt-4">
           This tutor searches the platform&apos;s lessons, encyclopedia entries, and research notes.
-          It returns short excerpts and links so you can verify the context.
+          Ask a question, then follow up. It returns a short grounded summary and source links so
+          you can verify the context; it does not use an external language model or invent claims.
         </p>
         <div className="mt-6">
           <Tutor />
