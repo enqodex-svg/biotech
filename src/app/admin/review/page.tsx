@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import type { Phase3Batch, Phase3Candidate } from "@/content/types";
 import queueData from "@/data/phase3_review_queue.json";
+import approvedData from "@/data/phase3_approved.json";
 
 export const metadata: Metadata = {
   title: "Research review queue",
@@ -10,11 +11,13 @@ export const metadata: Metadata = {
 };
 
 const queue = queueData as Phase3Batch;
+const approved = approvedData as Phase3Batch;
 const items: Phase3Candidate[] = queue.items;
 const journalItems = items.filter(
   (item) => item.source_type !== "preprint" && item.peer_review_status !== "not_peer_reviewed",
 );
 const preprintCount = items.length - journalItems.length;
+const exhausted = items.length === 0 && approved.count > 0;
 
 function date(value: string | undefined) {
   if (!value) return "Unknown date";
@@ -41,24 +44,36 @@ export default function ReviewPage() {
 
         <div className="card mt-6 p-5">
           <h2 className="text-xl">Recommended review order</h2>
-          <p className="mt-1 text-sm">
-            Start with the {journalItems.length} journal-article candidate{journalItems.length === 1 ? "" : "s"} first.
-            The remaining {preprintCount} preprint candidate{preprintCount === 1 ? "" : "s"} need
-            version and peer-review checks before publication.
-          </p>
-          {journalItems.length === 0 ? (
-            <p className="mt-2 text-sm">No journal-article candidates in this queue.</p>
+          {exhausted ? (
+            <>
+              <p className="mt-1 text-sm">
+                All {approved.count} candidates have been approved. The public digest is live; the
+                queue is empty until the next pipeline run.
+              </p>
+              <Link className="text-link mt-2 inline-block" href="/digest/">Open the public digest →</Link>
+            </>
           ) : (
-            <ol className="mt-3 space-y-2 text-sm">
-              {journalItems.map((item) => (
-                <li key={item.id} className="border-t border-white/10 pt-2 first:border-t-0 first:pt-0">
-                  <p className="font-semibold">{item.title}</p>
-                  <p className="text-xs text-[#b9c6bc]">
-                    {item.source} · {date(item.date)} · <code>{item.id}</code>
-                  </p>
-                </li>
-              ))}
-            </ol>
+            <>
+              <p className="mt-1 text-sm">
+                Start with the {journalItems.length} journal-article candidate{journalItems.length === 1 ? "" : "s"} first.
+                The remaining {preprintCount} preprint candidate{preprintCount === 1 ? "" : "s"} need
+                version and peer-review checks before publication.
+              </p>
+              {journalItems.length === 0 ? (
+                <p className="mt-2 text-sm">No journal-article candidates in this queue.</p>
+              ) : (
+                <ol className="mt-3 space-y-2 text-sm">
+                  {journalItems.map((item) => (
+                    <li key={item.id} className="border-t border-white/10 pt-2 first:border-t-0 first:pt-0">
+                      <p className="font-semibold">{item.title}</p>
+                      <p className="text-xs text-[#b9c6bc]">
+                        {item.source} · {date(item.date)} · <code>{item.id}</code>
+                      </p>
+                    </li>
+                  ))}
+                </ol>
+              )}
+            </>
           )}
         </div>
 
