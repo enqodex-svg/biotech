@@ -40,8 +40,8 @@ export default async function SimulationPage({ params }: { params: Promise<{ slu
           <div className="card p-4">
             <p className="tiny uppercase tracking-[0.14em] text-emerald">How to use</p>
             <p className="mt-2 text-sm text-[#d3ddd5]">
-              Move the controls and watch the readouts. Reset returns to the model defaults. The
-              model is intentionally simplified.
+              Move the controls and watch the readouts. Press <strong>Play · model</strong> where available to animate
+              the process; Reset returns to the model defaults. The model is intentionally simplified.
             </p>
           </div>
         </div>

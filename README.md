@@ -49,9 +49,17 @@ and no intervention is presented as proven human immortality.
   `404.html` for missing paths. `next start` is not used because the app is statically exported.
 - The interactive cell scene uses WebGL; if unavailable, the page still renders its fallback text.
 
+## Interactive simulations
+
+All eight simulation pages use client-side SVG models. Sliders change the model inputs; **Play · model**
+animates the dynamic processes. Each card shows the teaching formula and its limits. The constants
+(0.9 telomere shortening per division, 1.2 repair-to-risk factor, 1.5 stress-to-risk factor, and
+the sigmoid scale) are illustrative teaching scales, not empirical clinical constants.
+
 ## Phase 3 research operations
 
-The research pipeline prepares candidates and a clinical-trial snapshot; it does not publish.
+The research pipeline prepares candidates and a clinical-trial snapshot; the scheduled workflow
+can auto-approve and deploy them (see below).
 
 ```bash
 python3 scripts/research_pipeline.py --max-candidates 15 --max-trials 12

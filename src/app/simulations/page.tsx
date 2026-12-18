@@ -14,7 +14,8 @@ export default function SimulationsPage() {
         <p className="eyebrow">Interactive biology lab</p>
         <h1 className="display mt-3 text-[clamp(2.4rem,6vw,5rem)]">Explore mechanisms, not just facts</h1>
         <p className="lead mt-4">
-          These simplified models help you test ideas and see relationships. They are teaching
+          These simplified models help you test ideas and see relationships. Use the sliders to change the
+          inputs, and press <strong>Play</strong> where available to animate the process. They are teaching
           tools, not clinical simulators or predictions. Read the assumptions and limitations for
           each model.
         </p>
