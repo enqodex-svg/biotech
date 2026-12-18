@@ -23,6 +23,7 @@ const groups = [
       ["Knowledge map", "/knowledge-map/"],
       ["Search", "/search/"],
       ["Platform", "/platform/"],
+      ["Bookmarks", "/bookmarks/"],
       ["Roadmap", "/#road-to-immortality"],
     ],
   },

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
+import { BookmarkButton } from "./BookmarkButton";
 
 const links = [
   { href: "/learn/", label: "Learn" },
@@ -54,6 +55,7 @@ export function SiteHeader() {
         </nav>
 
         <div className="header-actions">
+          <BookmarkButton />
           <Link className="btn btn-ghost" href="/search/">Search</Link>
           <button
             type="button"

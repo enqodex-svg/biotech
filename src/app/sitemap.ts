@@ -6,7 +6,7 @@ import { anatomySystems, lessons, research, scientists, simulations, terms } fro
 const baseUrl = "https://enqodex-svg.github.io/biotech";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticRoutes = ["", "learn/", "encyclopedia/", "scientists/", "research/", "simulations/", "anatomy/", "knowledge-map/", "search/", "medical-disclaimer/", "history/", "trials/", "institutions/", "paths/", "tutor/", "platform/", "admin/"];
+  const staticRoutes = ["", "learn/", "encyclopedia/", "scientists/", "research/", "simulations/", "anatomy/", "knowledge-map/", "search/", "medical-disclaimer/", "history/", "trials/", "institutions/", "paths/", "tutor/", "platform/", "admin/", "bookmarks/"];
   const lessonRoutes = lessons.map((lesson) => `/learn/${lesson.slug}/`);
   const termRoutes = terms.map((term) => `/encyclopedia/${term.slug}/`);
   const scientistRoutes = scientists.map((scientist) => `/scientists/${scientist.slug}/`);

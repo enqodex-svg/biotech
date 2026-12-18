@@ -741,6 +741,14 @@ p {
   gap: 1rem;
 }
 
+.bookmark-button {
+  min-width: auto;
+}
+
+.bookmark-label {
+  white-space: nowrap;
+}
+
 .input,
 .select {
   width: 100%;

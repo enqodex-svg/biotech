@@ -15,6 +15,7 @@ export default function PlatformPage() {
     { title: "Learning paths", text: "Suggested sequences by level and goal.", href: "/paths/", icon: "◈" },
     { title: "AI biology tutor", text: "Local retrieval over lessons, terms, and research notes.", href: "/tutor/", icon: "✦" },
     { title: "Admin overview", text: "Content inventory and platform status for maintainers.", href: "/admin/", icon: "☰" },
+    { title: "Bookmarks", text: "Save pages for later in this browser.", href: "/bookmarks/", icon: "♢" },
   ];
 
   return (
