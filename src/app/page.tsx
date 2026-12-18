@@ -9,6 +9,7 @@ import {
 } from "@/content";
 import { RoadToImmortality } from "@/components/RoadToImmortality";
 import { HeroScene } from "@/components/HeroScene";
+import { HeroArt } from "@/components/HeroArt";
 import { LessonCard, ResearchCard, ScientistCard, SimulationCard } from "@/components/Cards";
 import { EvidenceBadge } from "@/components/EvidenceBadge";
 
@@ -65,6 +66,7 @@ export default function HomePage() {
             </div>
 
             <div className="hero-art">
+              <HeroArt />
               <HeroScene />
               <div className="absolute left-4 top-4 rounded-full border border-white/10 bg-black/30 px-3 py-1 text-xs text-[#cbd9d5] backdrop-blur">
                 <span className="text-emerald">●</span> Interactive cell · drag to orbit

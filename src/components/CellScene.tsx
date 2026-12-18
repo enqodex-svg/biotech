@@ -56,8 +56,11 @@ function Cell() {
 export function CellScene() {
   return (
     <div className="h-[28rem] w-full">
-      <Canvas camera={{ position: [0, 0, 4.2], fov: 42 }} dpr={[1, 2]}>
-        <color attach="background" args={["#06130f"]} />
+      <Canvas
+        camera={{ position: [0, 0, 4.2], fov: 42 }}
+        dpr={[1, 2]}
+        gl={{ antialias: true, alpha: true }}
+      >
         <ambientLight intensity={1.15} />
         <directionalLight position={[2, 3, 2]} intensity={1.5} />
         <pointLight position={[-2, -1, 1]} intensity={18} color="#e58b7c" />
