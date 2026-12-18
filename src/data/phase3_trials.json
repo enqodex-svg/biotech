@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T08:58:25+00:00",
-  "run_id": "20261218T085751Z",
+  "generated_at": "2026-12-18T09:07:50+00:00",
+  "run_id": "20261218T090721Z",
   "count": 7,
   "studies": [
     {
@@ -156,7 +156,6 @@
     "senolytics: HTTPError: HTTP Error 503: ",
     "telomeres: HTTPError: HTTP Error 503: ",
     "partial-reprogramming: HTTPError: HTTP Error 503: ",
-    "dna-repair: HTTPError: HTTP Error 503: ",
-    "No fresh candidates; preserved previous queue to avoid emptying it during a source outage."
+    "dna-repair: HTTPError: HTTP Error 503: "
   ]
 }
