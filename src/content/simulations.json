@@ -1,0 +1,111 @@
+[
+  {
+    "slug": "dna-replication",
+    "title": "DNA Replication",
+    "summary": "Explore how a replication fork copies DNA and how speed and fidelity relate to errors.",
+    "kind": "dna",
+    "evidence": "established",
+    "controls": [
+      { "id": "rate", "label": "Replication rate", "min": 1, "max": 10, "step": 1, "value": 5, "unit": "x" },
+      { "id": "fidelity", "label": "Replication fidelity", "min": 1, "max": 10, "step": 1, "value": 8, "unit": "/10" }
+    ],
+    "whatItShows": "A moving replication fork, template strands, and newly synthesized DNA. The model shows a simplified fork, not a full molecular machine.",
+    "assumptions": "Constant rate, one fork, no strand asymmetry, no detailed polymerase dynamics.",
+    "limitations": "Real replication involves many proteins, checkpoints, and repair; errors are repaired and not all mutations persist."
+  },
+  {
+    "slug": "crispr",
+    "title": "CRISPR Targeting",
+    "summary": "Explore how guide specificity and target matching influence cutting and off-target risk.",
+    "kind": "crispr",
+    "evidence": "established",
+    "controls": [
+      { "id": "specificity", "label": "Guide specificity", "min": 1, "max": 10, "step": 1, "value": 8, "unit": "/10" },
+      { "id": "cutEfficiency", "label": "Cut efficiency", "min": 1, "max": 10, "step": 1, "value": 7, "unit": "/10" }
+    ],
+    "whatItShows": "A guide RNA, target site, Cas nuclease, and possible repair outcomes. Specificity is simplified.",
+    "assumptions": "One target, one guide, no delivery limits, no immune response, no large rearrangements.",
+    "limitations": "Off-target editing, chromatin context, repair outcomes, and delivery are complex; this is not a safety predictor."
+  },
+  {
+    "slug": "cell-division",
+    "title": "Cell Division",
+    "summary": "Move through a simplified cell cycle and observe chromosome behavior at different stages.",
+    "kind": "cell",
+    "evidence": "established",
+    "controls": [
+      { "id": "progress", "label": "Cell-cycle progress", "min": 0, "max": 100, "step": 1, "value": 25, "unit": "%" }
+    ],
+    "whatItShows": "A simplified cell cycle from interphase through mitosis, with chromosome condensation and separation.",
+    "assumptions": "One cell, one division, no meiosis, no checkpoint failures.",
+    "limitations": "The real cell cycle has checkpoints, organelles, and tissue-specific variation; cancer can involve cycle dysregulation."
+  },
+  {
+    "slug": "telomere-shortening",
+    "title": "Telomere Shortening",
+    "summary": "Explore how repeated divisions can shorten telomeres and how that relates to a simplified senescence risk.",
+    "kind": "telomere",
+    "evidence": "established",
+    "controls": [
+      { "id": "divisions", "label": "Cell divisions", "min": 0, "max": 100, "step": 1, "value": 20, "unit": "" }
+    ],
+    "whatItShows": "A telomere length bar and a simple senescence-risk readout. This is a teaching model, not a clinical measurement.",
+    "assumptions": "Linear shortening, one cell type, no telomerase, no alternative lengthening, no tissue context.",
+    "limitations": "Telomere length varies by cell and person; aging is multifactorial. Do not use this to assess an individual."
+  },
+  {
+    "slug": "protein-synthesis",
+    "title": "Protein Synthesis",
+    "summary": "Explore transcription/translation speed and the effect of fidelity on protein output.",
+    "kind": "protein",
+    "evidence": "established",
+    "controls": [
+      { "id": "rate", "label": "Synthesis rate", "min": 1, "max": 10, "step": 1, "value": 6, "unit": "x" },
+      { "id": "fidelity", "label": "Translation fidelity", "min": 1, "max": 10, "step": 1, "value": 9, "unit": "/10" }
+    ],
+    "whatItShows": "An mRNA message, ribosome, amino acids, and a growing polypeptide with a simplified error rate.",
+    "assumptions": "One mRNA, one ribosome, no folding or modification, no degradation.",
+    "limitations": "Protein function depends on folding, trafficking, interactions, and environment; errors may be repaired or tolerated."
+  },
+  {
+    "slug": "stem-differentiation",
+    "title": "Stem Cell Differentiation",
+    "summary": "Explore how a differentiation signal can shift a stem cell toward a simplified lineage state.",
+    "kind": "stem",
+    "evidence": "established",
+    "controls": [
+      { "id": "signal", "label": "Differentiation signal", "min": 0, "max": 100, "step": 1, "value": 40, "unit": "%" }
+    ],
+    "whatItShows": "A stem cell with markers and a lineage readout; the model simplifies many possible fates.",
+    "assumptions": "One lineage, one signal, no niche, no epigenetic feedback, no maturation time.",
+    "limitations": "Real differentiation is multifactorial; cells can change state, and potency is context-dependent."
+  },
+  {
+    "slug": "dna-repair",
+    "title": "DNA Repair",
+    "summary": "Compare damage load with repair capacity and see a simplified mutation-risk readout.",
+    "kind": "repair",
+    "evidence": "established",
+    "controls": [
+      { "id": "damage", "label": "DNA damage load", "min": 0, "max": 100, "step": 1, "value": 30, "unit": "%" },
+      { "id": "repair", "label": "Repair capacity", "min": 0, "max": 100, "step": 1, "value": 70, "unit": "%" }
+    ],
+    "whatItShows": "Damage, repair activity, and a simplified mutation-risk estimate. Different lesions use different repair pathways.",
+    "assumptions": "Generic repair, one damage type, no cell type, no apoptosis or immune clearance.",
+    "limitations": "Repair is pathway-specific; unrepaired damage can lead to mutations, senescence, or cancer. This is not a clinical risk calculator."
+  },
+  {
+    "slug": "cellular-aging",
+    "title": "Cellular Aging",
+    "summary": "Explore stress and repair capacity in a simplified model of senescence and inflammation.",
+    "kind": "aging",
+    "evidence": "established",
+    "controls": [
+      { "id": "stress", "label": "Cellular stress", "min": 0, "max": 100, "step": 1, "value": 45, "unit": "%" },
+      { "id": "repair", "label": "Repair/maintenance capacity", "min": 0, "max": 100, "step": 1, "value": 65, "unit": "%" }
+    ],
+    "whatItShows": "A simplified cell with stress, maintenance, senescence risk, and inflammatory signaling.",
+    "assumptions": "One cell, generic stress, no tissue immune context, no systemic aging.",
+    "limitations": "Aging is multicellular and systemic; senescence and inflammation are context-dependent. This is not a diagnosis."
+  }
+]

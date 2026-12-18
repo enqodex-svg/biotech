@@ -1,0 +1,578 @@
+[
+  {
+    "slug": "cell-biology",
+    "title": "Cells: The Basic Unit of Life",
+    "level": "Beginner",
+    "duration": "12 min",
+    "evidence": "established",
+    "summary": "Every living organism is made of cells, and the cell is the smallest unit that can carry out the processes of life.",
+    "simple": "A cell is a tiny, membrane-bound package that takes in nutrients, uses energy, builds proteins, and copies its genetic material. Some organisms are single cells; you are made of trillions of them.",
+    "theory": [
+      {
+        "heading": "Cell theory",
+        "body": "All known living things are composed of cells, the cell is the basic structural and functional unit of life, and all cells come from pre-existing cells. Cells are highly organized chemical systems bounded by a membrane."
+      },
+      {
+        "heading": "Prokaryotes and eukaryotes",
+        "body": "Prokaryotes, such as bacteria, typically lack a membrane-bound nucleus and organelles. Eukaryotes, including plants, fungi, and animals, have a nucleus and membrane-bound organelles such as mitochondria and the endoplasmic reticulum."
+      },
+      {
+        "heading": "Organelles and division of labour",
+        "body": "Mitochondria produce usable energy through cellular respiration; ribosomes build proteins; the endoplasmic reticulum and Golgi apparatus process and transport molecules; lysosomes digest waste in many animal cells. The plasma membrane controls what moves in and out and allows cell signalling."
+      },
+      {
+        "heading": "Cell cycle and homeostasis",
+        "body": "Cells grow, replicate their DNA, and divide through the cell cycle. Homeostasis keeps internal conditions within usable ranges. Regulation of the cell cycle is critical; failures can contribute to cancer."
+      }
+    ],
+    "diagram": {
+      "kind": "cell",
+      "title": "A generalized animal cell",
+      "caption": "Membrane, cytoplasm, nucleus, mitochondria, endoplasmic reticulum, Golgi apparatus, and ribosomes. Organelle proportions vary by cell type."
+    },
+    "example": "A skin cell uses glucose and oxygen to make ATP, exchanges gases and nutrients through its membrane, and maintains a protective barrier. A sperm cell has a different shape and organelle arrangement adapted to movement.",
+    "references": [
+      "NIH National Library of Medicine — MedlinePlus: Cell",
+      "Nature Scitable — Cell structure",
+      "Khan Academy — Cell biology"
+    ],
+    "quiz": [
+      {
+        "question": "What is the basic structural and functional unit of life?",
+        "options": ["Tissue", "Cell", "Organ", "Molecule"],
+        "answer": 1,
+        "explanation": "Cells are the smallest units that carry out life processes; tissues and organs are made of cells."
+      },
+      {
+        "question": "Which structure is typically present in eukaryotic cells but not prokaryotic cells?",
+        "options": ["Cell membrane", "Nucleus", "Ribosomes", "Cytoplasm"],
+        "answer": 1,
+        "explanation": "Eukaryotes usually have a membrane-bound nucleus; prokaryotes generally do not."
+      }
+    ]
+  },
+  {
+    "slug": "dna-rna-protein",
+    "title": "DNA, RNA, and Protein",
+    "level": "Beginner",
+    "duration": "15 min",
+    "evidence": "established",
+    "summary": "DNA stores hereditary information, RNA helps express it, and proteins carry out much of the work in cells.",
+    "simple": "DNA is a long instruction manual written in a four-letter code. RNA copies and carries messages from DNA. Proteins do many jobs, including moving, signalling, and acting as enzymes.",
+    "theory": [
+      {
+        "heading": "The central dogma",
+        "body": "DNA is transcribed into RNA, and RNA is translated into protein. The flow is often summarized as DNA → RNA → protein. Regulation can occur at many steps, and some RNAs have direct functions rather than encoding proteins."
+      },
+      {
+        "heading": "Structure and copying",
+        "body": "DNA has two complementary strands with bases paired as A–T and G–C. During cell division, DNA is replicated so each daughter cell receives a copy. RNA uses uracil instead of thymine in many RNA molecules."
+      },
+      {
+        "heading": "Translation",
+        "body": "Messenger RNA carries a sequence of codons to ribosomes. Transfer RNAs bring amino acids; the ribosome joins them into a polypeptide. Folding and modifications then shape the protein's function."
+      },
+      {
+        "heading": "Variation and mutation",
+        "body": "Changes in DNA sequence can alter or not alter protein function. Mutations can be inherited or acquired. Environmental damage and replication errors are sources of variation; repair systems reduce, but do not eliminate, errors."
+      }
+    ],
+    "diagram": {
+      "kind": "dna",
+      "title": "From DNA to protein",
+      "caption": "Transcription produces RNA; translation produces a polypeptide. The central dogma is a useful model, not a description of every RNA."
+    },
+    "example": "A change in one DNA base may change an amino acid in a protein, or it may have no effect because of redundancy in the genetic code. The consequence depends on the gene, the change, and the protein's context.",
+    "references": [
+      "Nature Scitable — DNA, RNA, and proteins",
+      "NIH — Genetics and genomics resources",
+      "Khan Academy — DNA structure and function"
+    ],
+    "quiz": [
+      {
+        "question": "Which base pairs with adenine in DNA?",
+        "options": ["Cytosine", "Uracil", "Thymine", "Guanine"],
+        "answer": 2,
+        "explanation": "In DNA, adenine pairs with thymine; RNA uses uracil instead of thymine."
+      },
+      {
+        "question": "Where is protein synthesis information translated?",
+        "options": ["Nucleus", "Ribosome", "Mitochondrion", "Golgi apparatus"],
+        "answer": 1,
+        "explanation": "Ribosomes translate mRNA into a polypeptide chain."
+      }
+    ]
+  },
+  {
+    "slug": "genetics-crispr",
+    "title": "Genetics and CRISPR",
+    "level": "Intermediate",
+    "duration": "18 min",
+    "evidence": "established",
+    "summary": "Genes carry inherited information, and CRISPR is a powerful genome-editing toolkit whose use requires careful scientific and ethical judgment.",
+    "simple": "Genes are sections of DNA that influence traits and cell functions. CRISPR is a natural bacterial defence system that scientists have adapted to cut or modify DNA at a chosen sequence.",
+    "theory": [
+      {
+        "heading": "Inheritance and variation",
+        "body": "DNA is organized into genes and chromosomes. Inheritance patterns depend on the type of chromosome, the gene, and the variant. Many traits are polygenic and influenced by environment, so simple Mendelian expectations do not cover most human traits."
+      },
+      {
+        "heading": "How CRISPR works",
+        "body": "A guide RNA directs a Cas nuclease to a complementary DNA sequence. The nuclease creates a double-strand break; the cell repairs it by non-homologous end joining, which can disrupt a gene, or by homology-directed repair with a template, which can insert a desired sequence."
+      },
+      {
+        "heading": "Specificity and limits",
+        "body": "Editing is not always perfectly specific. Off-target effects, large rearrangements, delivery challenges, and immune responses are active research areas. CRISPR is a tool, not a guarantee of correcting a disease."
+      },
+      {
+        "heading": "Ethics and governance",
+        "body": "Somatic editing affects the patient's cells and is studied in some therapies; heritable germline editing raises profound ethical, legal, and safety questions. Regulation varies by country."
+      }
+    ],
+    "diagram": {
+      "kind": "crispr",
+      "title": "CRISPR targeting and repair",
+      "caption": "Guide RNA directs Cas to a DNA target; repair can disrupt the gene or incorporate a template."
+    },
+    "example": "Researchers can use CRISPR to study gene function in cells by disrupting a gene and observing the result. Therapeutic applications require delivery, safety, and efficacy evidence in the relevant tissue or disease.",
+    "references": [
+      "NIH — Genome editing resources",
+      "Nature Reviews Molecular Cell Biology — CRISPR approaches",
+      "World Health Organization — genome editing governance"
+    ],
+    "quiz": [
+      {
+        "question": "What does the CRISPR guide RNA do?",
+        "options": ["Builds proteins", "Directs the nuclease to a DNA sequence", "Copies DNA", "Transports amino acids"],
+        "answer": 1,
+        "explanation": "The guide RNA base-pairs with the target sequence and directs the Cas nuclease."
+      },
+      {
+        "question": "Which repair outcome can disrupt a gene?",
+        "options": ["Non-homologous end joining", "Only translation", "Only transcription", "Only replication"],
+        "answer": 0,
+        "explanation": "Non-homologous end joining can introduce insertions or deletions that disrupt a gene."
+      }
+    ]
+  },
+  {
+    "slug": "epigenetics",
+    "title": "Epigenetics and Gene Regulation",
+    "level": "Intermediate",
+    "duration": "16 min",
+    "evidence": "established",
+    "summary": "Epigenetic marks help regulate gene activity without changing the DNA sequence, and they are influenced by development, environment, and time.",
+    "simple": "If DNA is the instruction manual, epigenetics is like a set of highlights, bookmarks, and locks that influence which instructions are used. These marks can change during life and can be influenced by environment and behaviour.",
+    "theory": [
+      {
+        "heading": "Chromatin and access",
+        "body": "DNA is wrapped around histones to form chromatin. Tightly packed chromatin is generally less accessible for transcription; looser chromatin is more accessible. Chemical marks on DNA and histones help regulate this."
+      },
+      {
+        "heading": "Common mechanisms",
+        "body": "DNA methylation, often at CpG sites, is frequently associated with reduced gene expression. Histone acetylation is generally associated with more open chromatin and active transcription; other histone modifications have context-dependent effects."
+      },
+      {
+        "heading": "Development, environment, and aging",
+        "body": "Epigenetic patterns help guide cell differentiation. Environmental exposures, stress, diet, and aging are associated with epigenetic changes, but causality, reversibility, and human health effects require careful study."
+      },
+      {
+        "heading": "Epigenetic reprogramming",
+        "body": "Reprogramming can alter cell identity and is central to stem cell and regenerative research. Complete reprogramming carries risks, including loss of cell identity and cancer-related concerns; controlled partial approaches are investigational."
+      }
+    ],
+    "diagram": {
+      "kind": "epigenetics",
+      "title": "Chromatin and gene regulation",
+      "caption": "DNA, histones, chromatin compaction, and epigenetic marks influence whether a gene is more or less accessible."
+    },
+    "example": "Two cells with the same DNA can become a neuron or a muscle cell because different genes are active. Epigenetic and regulatory programmes help produce those different patterns.",
+    "references": [
+      "Nature Reviews Genetics — Epigenetics",
+      "NIH — Epigenetics resources",
+      "Cold Spring Harbor Laboratory — Epigenetics"
+    ],
+    "quiz": [
+      {
+        "question": "Epigenetic changes generally affect:",
+        "options": ["DNA sequence", "Gene activity", "Chromosome number", "Protein amino-acid sequence"],
+        "answer": 1,
+        "explanation": "Epigenetic marks regulate gene expression without changing the DNA sequence itself."
+      },
+      {
+        "question": "Which is commonly associated with reduced gene expression?",
+        "options": ["DNA methylation at CpG sites", "Histone acetylation only", "mRNA translation", "Telomere elongation"],
+        "answer": 0,
+        "explanation": "DNA methylation is often associated with reduced expression, though context matters."
+      }
+    ]
+  },
+  {
+    "slug": "stem-cells",
+    "title": "Stem Cells and Differentiation",
+    "level": "Intermediate",
+    "duration": "16 min",
+    "evidence": "established",
+    "summary": "Stem cells can self-renew and give rise to other cell types; their potency and environment shape what they can become.",
+    "simple": "Stem cells are unspecialized cells that can renew themselves and develop into more specialized cells. A fertilized egg has very broad potential; adult stem cells usually have narrower potential.",
+    "theory": [
+      {
+        "heading": "Potency",
+        "body": "Totipotent cells can form the embryo and supporting tissues; pluripotent cells can form most embryonic cell types but not usually placental tissues; multipotent cells form a limited range; unipotent cells produce one cell type."
+      },
+      {
+        "heading": "Differentiation",
+        "body": "Differentiation is driven by gene regulation, signalling, and the cell's environment. A muscle cell and a nerve cell can have the same DNA but different active gene programmes."
+      },
+      {
+        "heading": "Stem cell niches and therapies",
+        "body": "Stem cells live in niches that regulate self-renewal and differentiation. Some blood stem cell transplants are established clinical treatments; other applications, including many organ-repair ideas, remain investigational."
+      },
+      {
+        "heading": "Induced pluripotent stem cells",
+        "body": "Reprogramming adult cells to a pluripotent-like state can produce induced pluripotent stem cells. This is powerful for research and disease modeling, but safety, differentiation control, and immunogenicity are important issues."
+      }
+    ],
+    "diagram": {
+      "kind": "stem",
+      "title": "Stem cell potency and differentiation",
+      "caption": "Potency decreases from zygote to pluripotent, multipotent, and usually unipotent states; environment and signals guide differentiation."
+    },
+    "example": "A hematopoietic stem cell can give rise to several blood cell types. A skin stem cell helps replenish the skin's outer layers. Different stem cells have different niches and roles.",
+    "references": [
+      "NIH — Stem cell information",
+      "ISSCR — Stem cell facts",
+      "Nature Reviews Molecular Cell Biology — Stem cells"
+    ],
+    "quiz": [
+      {
+        "question": "Which stem cell type has the broadest potential?",
+        "options": ["Multipotent", "Pluripotent", "Totipotent", "Unipotent"],
+        "answer": 2,
+        "explanation": "Totipotent cells can form the embryo and supporting tissues; pluripotent cells are very broad but usually not totipotent."
+      },
+      {
+        "question": "What mainly guides differentiation?",
+        "options": ["DNA sequence alone", "Gene regulation, signals, and environment", "Only the cell's age", "Only membrane colour"],
+        "answer": 1,
+        "explanation": "Differentiation is a regulated change in gene activity and cell behaviour."
+      }
+    ]
+  },
+  {
+    "slug": "regenerative-medicine",
+    "title": "Regenerative Medicine and Repair",
+    "level": "Intermediate",
+    "duration": "18 min",
+    "evidence": "established",
+    "summary": "Regenerative medicine aims to restore or replace damaged tissues and organs using biology, materials, and engineering; some treatments are established, many are experimental.",
+    "simple": "The body repairs some tissues naturally. Regenerative medicine tries to help repair, replace, or regenerate tissues using cells, scaffolds, signals, or engineered organs. Success depends on the tissue and the clinical context.",
+    "theory": [
+      {
+        "heading": "Healing versus regeneration",
+        "body": "Some tissues repair by scarring; others can regenerate. Regeneration requires the right cell types, signals, architecture, and blood supply. Scar tissue can be protective but may not restore normal function."
+      },
+      {
+        "heading": "Tools",
+        "body": "Approaches include stem cell therapies, tissue engineering with scaffolds and growth factors, organoids, and organ transplantation. Each has challenges: delivery, survival, immune rejection, vascularization, safety, and cost."
+      },
+      {
+        "heading": "Clinical evidence",
+        "body": "Some cell therapies are established for specific indications. Many regenerative claims are based on small or early studies. Patients should rely on regulated clinical care and evidence, not marketing alone."
+      },
+      {
+        "heading": "Bioprinting and organs",
+        "body": "3D bioprinting and organ engineering are active research areas. Building a functional solid organ requires multiple cell types, vasculature, innervation, and long-term function; simple tissue constructs are easier than whole organs."
+      }
+    ],
+    "diagram": {
+      "kind": "regenerative",
+      "title": "Tissue repair and regenerative strategies",
+      "caption": "Repair, regeneration, cell-based therapy, scaffolds, and transplantation are related but not equivalent."
+    },
+    "example": "Skin wounds can heal with a mixture of regeneration and scarring. Blood stem cell transplantation is an established therapy for certain blood disorders. Complex organ regeneration remains largely experimental.",
+    "references": [
+      "NIH — Regenerative medicine",
+      "FDA — Cell and gene therapy information",
+      "Nature Reviews Materials — Tissue engineering"
+    ],
+    "quiz": [
+      {
+        "question": "What is a major challenge in engineering a whole solid organ?",
+        "options": ["Making it colourful", "Vascularization and long-term function", "Only its size", "Only its shape"],
+        "answer": 1,
+        "explanation": "A functional organ needs blood vessels, appropriate cells, and long-term function."
+      },
+      {
+        "question": "Which statement is most accurate?",
+        "options": ["All regenerative treatments are established", "Some treatments are established and many are experimental", "Regenerative medicine only uses drugs", "Stem cells always form tumours"],
+        "answer": 1,
+        "explanation": "The field includes established therapies and many investigational approaches."
+      }
+    ]
+  },
+  {
+    "slug": "synthetic-biology",
+    "title": "Synthetic Biology",
+    "level": "Advanced",
+    "duration": "18 min",
+    "evidence": "established",
+    "summary": "Synthetic biology applies engineering principles to design and build biological systems, with real promise and real safety and governance questions.",
+    "simple": "Synthetic biology treats biological parts like programmable components. Scientists design genetic circuits or organisms to perform useful functions, such as producing molecules or sensing conditions.",
+    "theory": [
+      {
+        "heading": "Parts and circuits",
+        "body": "Standard biological parts include promoters, ribosome binding sites, coding sequences, and terminators. Genetic circuits combine these to produce logic-like behaviour, though living systems are noisy and context-dependent."
+      },
+      {
+        "heading": "Applications",
+        "body": "Applications include engineered microbes for manufacturing, biosensors, and research tools. Biosafety and biosecurity are central; containment, kill switches, and oversight are design and policy concerns."
+      },
+      {
+        "heading": "Limits",
+        "body": "Biological systems evolve and interact with environments. Predictability is limited; performance in a lab may not translate to a real-world setting. Scaling, cost, and regulation matter."
+      },
+      {
+        "heading": "Responsible innovation",
+        "body": "Synthetic biology raises questions about dual-use, environmental release, intellectual property, and equitable access. Responsible innovation requires early risk assessment and transparent governance."
+      }
+    ],
+    "diagram": {
+      "kind": "synthetic",
+      "title": "A genetic circuit concept",
+      "caption": "Sensors, promoters, and regulatory elements can combine to produce a designed response in a cell."
+    },
+    "example": "Engineered yeast can be used to produce a chemical precursor. The exact pathway, safety controls, and regulatory approval depend on the organism, product, and environment.",
+    "references": [
+      "NIH — Synthetic biology",
+      "American Academy of Arts and Sciences — Synthetic biology",
+      "Nature Chemical Biology — Synthetic biology"
+    ],
+    "quiz": [
+      {
+        "question": "A core goal of synthetic biology is to:",
+        "options": ["Only cure all diseases", "Design and engineer biological systems", "Replace all natural evolution", "Avoid all safety testing"],
+        "answer": 1,
+        "explanation": "Synthetic biology designs and builds biological systems, with safety and governance."
+      },
+      {
+        "question": "Why is predictability a challenge?",
+        "options": ["Biological systems are noisy and evolve", "Cells have no DNA", "Genetic circuits never work", "Environment does not matter"],
+        "answer": 0,
+        "explanation": "Living systems are complex, noisy, and adaptive; lab results may not scale."
+      }
+    ]
+  },
+  {
+    "slug": "neuroscience",
+    "title": "Neuroscience: Circuits and Plasticity",
+    "level": "Intermediate",
+    "duration": "18 min",
+    "evidence": "established",
+    "summary": "The nervous system processes information through neurons and circuits, and the brain changes with experience, development, and injury.",
+    "simple": "Neurons send electrical and chemical signals. Networks of neurons process senses, movement, memory, and emotion. Connections can strengthen or weaken with use.",
+    "theory": [
+      {
+        "heading": "Neurons and synapses",
+        "body": "Neurons receive signals at dendrites, integrate them in the cell body, and transmit action potentials along axons. Synapses transmit chemical or electrical signals to target cells."
+      },
+      {
+        "heading": "Action potentials and neurotransmitters",
+        "body": "An action potential is a rapid electrical signal. At a synapse, neurotransmitters can excite or inhibit the next cell, depending on the receptor and context."
+      },
+      {
+        "heading": "Plasticity",
+        "body": "Synaptic plasticity and structural changes support learning and memory. Plasticity is limited by age, context, and injury; the brain is not simply a fixed machine."
+      },
+      {
+        "heading": "Systems and disease",
+        "body": "Neural circuits support sensory, motor, and cognitive functions. Neurodegenerative and psychiatric conditions involve complex, multi-factorial processes; simple one-gene explanations are often insufficient."
+      }
+    ],
+    "diagram": {
+      "kind": "brain",
+      "title": "A neuron and synapse",
+      "caption": "Dendrites receive input, the axon transmits an action potential, and synapses pass signals to target cells."
+    },
+    "example": "Learning a motor skill can involve changes in synaptic strength and circuit activity. These changes are part of plasticity, not a single “memory molecule” in most cases.",
+    "references": [
+      "NIH — Brain and neuroscience resources",
+      "Nature Reviews Neuroscience — Synaptic plasticity",
+      "Khan Academy — Neuroscience"
+    ],
+    "quiz": [
+      {
+        "question": "What is an action potential?",
+        "options": ["A chemical neurotransmitter", "A rapid electrical signal", "A DNA base", "A hormone"],
+        "answer": 1,
+        "explanation": "Action potentials are rapid electrical signals along neurons."
+      },
+      {
+        "question": "Plasticity means:",
+        "options": ["The nervous system is fixed", "The nervous system can change with experience or injury", "Only muscles change", "DNA is rewritten"],
+        "answer": 1,
+        "explanation": "Plasticity refers to activity-dependent and developmental changes in the nervous system."
+      }
+    ]
+  },
+  {
+    "slug": "immunology",
+    "title": "Immunology: Defence and Memory",
+    "level": "Intermediate",
+    "duration": "18 min",
+    "evidence": "established",
+    "summary": "The immune system distinguishes foreign or damaged material, coordinates defence, and can develop memory; it also requires tolerance to avoid attacking the body.",
+    "simple": "Immune cells detect threats, coordinate responses, and remember some invaders. Barriers, innate immunity act quickly; adaptive immunity is more specific and can create memory.",
+    "theory": [
+      {
+        "heading": "Innate and adaptive immunity",
+        "body": "Innate immunity includes barriers, phagocytes, inflammation, and complement; it responds quickly and broadly. Adaptive immunity includes B and T cells, antigen recognition, and memory."
+      },
+      {
+        "heading": "Antibodies and vaccines",
+        "body": "B cells can produce antibodies that bind specific antigens. Vaccines expose the immune system to a safe antigen or instructions to build a response, creating memory without causing the full disease (depending on the vaccine)."
+      },
+      {
+        "heading": "Tolerance and autoimmunity",
+        "body": "The immune system must distinguish self from non-self and tolerate harmless exposures. Autoimmunity occurs when tolerance or regulation fails; allergies involve inappropriate responses to harmless antigens."
+      },
+      {
+        "heading": "Immunotherapy",
+        "body": "Immunotherapies harness or modulate immune responses for cancer, infection, and immune disease. They can be powerful and can cause immune-related adverse events; monitoring and patient selection matter."
+      }
+    ],
+    "diagram": {
+      "kind": "immune",
+      "title": "Innate and adaptive immunity",
+      "caption": "Barriers and innate cells respond broadly; B and T cells provide specific recognition and memory."
+    },
+    "example": "A vaccine can generate memory B and T cells against a pathogen. If the pathogen later infects, the immune response may be faster and stronger. Vaccine safety and efficacy are studied in clinical trials.",
+    "references": [
+      "NIH — Immunology resources",
+      "WHO — Vaccines and immunization",
+      "Nature Reviews Immunology"
+    ],
+    "quiz": [
+      {
+        "question": "Which is a feature of adaptive immunity?",
+        "options": ["Immediate, broad response", "Specific recognition and memory", "Only skin barriers", "Only inflammation"],
+        "answer": 1,
+        "explanation": "Adaptive immunity is specific and can develop memory."
+      },
+      {
+        "question": "Autoimmunity is:",
+        "options": ["A normal response to all antigens", "A failure of tolerance that attacks self", "A type of vaccine", "Only a bacterial infection"],
+        "answer": 1,
+        "explanation": "Autoimmunity involves an inappropriate immune response against self."
+      }
+    ]
+  },
+  {
+    "slug": "bioinformatics-ai",
+    "title": "Bioinformatics and AI",
+    "level": "Advanced",
+    "duration": "20 min",
+    "evidence": "established",
+    "summary": "Bioinformatics turns biological data into knowledge; AI can support pattern detection and prediction, but biological validation remains essential.",
+    "simple": "DNA, RNA, proteins, and clinical data are massive and complex. Computational tools organize, compare, and model them. AI can help find patterns, but predictions need biological and clinical validation.",
+    "theory": [
+      {
+        "heading": "Data types",
+        "body": "Genomics, transcriptomics, proteomics, metabolomics, imaging, and clinical data have different structures and noise. Quality control, metadata, batch effects, and sample size matter."
+      },
+      {
+        "heading": "Methods",
+        "body": "Sequence alignment, assembly, variant calling, network analysis, statistical modeling, and machine learning are common. Results depend on assumptions, preprocessing, and appropriate validation."
+      },
+      {
+        "heading": "AI in biology",
+        "body": "AI can assist with protein structure prediction, image analysis, drug repurposing, and pattern detection. It can also amplify bias, overfit, or produce plausible but unsupported claims."
+      },
+      {
+        "heading": "Validation and reproducibility",
+        "body": "Computational findings require experimental and clinical validation. Reproducible workflows, transparent data provenance, and independent replication are essential."
+      }
+    ],
+    "diagram": {
+      "kind": "bioinfo",
+      "title": "From data to biological insight",
+      "caption": "Raw data are processed, modeled, interpreted, and validated experimentally or clinically."
+    },
+    "example": "A machine-learning model may predict which patients have a higher risk of a complication. Before clinical use, it needs external validation, calibration, safety review, and clear limits.",
+    "references": [
+      "Nature Reviews Genetics — Bioinformatics",
+      "NIH — Bioinformatics resources",
+      "Nature Methods — Computational biology"
+    ],
+    "quiz": [
+      {
+        "question": "Why is external validation important for a biological AI model?",
+        "options": ["It guarantees a cure", "It tests generalization to new data and settings", "It removes the need for biology", "It makes the model faster"],
+        "answer": 1,
+        "explanation": "External validation helps assess whether a model generalizes beyond its training data."
+      },
+      {
+        "question": "A computational prediction in biology should generally be:",
+        "options": ["Accepted without test", "Validated experimentally or clinically where relevant", "Deleted", "Kept private"],
+        "answer": 1,
+        "explanation": "Computational predictions are hypotheses until validated."
+      }
+    ]
+  },
+  {
+    "slug": "aging-science",
+    "title": "Aging Science: Hallmarks and Evidence",
+    "level": "Advanced",
+    "duration": "22 min",
+    "evidence": "established",
+    "summary": "Aging is a multifactorial biological process with many hallmarks; interventions show promise in some models, but human lifespan extension is not established.",
+    "simple": "Aging is the gradual decline in physiological function that increases vulnerability to disease. Many biological processes contribute, including DNA damage, cell senescence, mitochondrial changes, and altered nutrient sensing.",
+    "theory": [
+      {
+        "heading": "Hallmarks of aging",
+        "body": "Proposed hallmarks include genomic instability, telomere attrition, epigenetic alterations, loss of proteostasis, disabled macroautophagy, mitochondrial dysfunction, cellular senescence, stem cell exhaustion, altered intercellular communication, and chronic inflammation. These are interacting processes, not a single cause."
+      },
+      {
+        "heading": "Cellular senescence",
+        "body": "Senescent cells stop dividing and can secrete signalling factors. Senescence can be protective or harmful depending on context. Senolytics aim to clear senescent cells; most evidence is preclinical, and human trials are limited."
+      },
+      {
+        "heading": "Telomeres and repair",
+        "body": "Telomeres protect chromosome ends and shorten with some cell divisions. Telomere shortening is one aspect of aging, not the whole story. DNA repair and mitochondrial function also contribute."
+      },
+      {
+        "heading": "Interventions",
+        "body": "Caloric restriction, exercise, sleep, and some drugs are studied for healthspan. Some extend lifespan in animal models; human evidence for lifespan extension is limited. Reprogramming, senolytics, and telomerase approaches carry serious safety questions."
+      },
+      {
+        "heading": "Healthspan versus lifespan",
+        "body": "A major goal is extending healthy life, not merely maximum lifespan. Metrics include morbidity, frailty, and functional capacity. Claims should distinguish animal models, surrogate markers, and clinical outcomes."
+      }
+    ],
+    "diagram": {
+      "kind": "aging",
+      "title": "Interconnected aging processes",
+      "caption": "Genomic instability, senescence, mitochondria, inflammation, and other processes interact."
+    },
+    "example": "A senolytic drug may reduce senescent cells in an animal model. Whether it improves human healthspan, and with what risks, requires controlled human studies.",
+    "references": [
+      "NIH National Institute on Aging — Aging research",
+      "Cell — Hallmarks of aging reviews",
+      "Nature Medicine — Aging interventions"
+    ],
+    "quiz": [
+      {
+        "question": "Why is animal lifespan evidence not enough to prove a human aging treatment?",
+        "options": ["Animals are not alive", "Species, physiology, dosing, and human outcomes differ", "Animal studies are always false", "Humans do not age"],
+        "answer": 1,
+        "explanation": "Animal findings are hypotheses for human research; translation is not automatic."
+      },
+      {
+        "question": "Healthspan is best described as:",
+        "options": ["Maximum lifespan", "Healthy, functional years", "The number of birthdays", "Only the absence of disease at birth"],
+        "answer": 1,
+        "explanation": "Healthspan emphasizes healthy and functional years, not just lifespan."
+      }
+    ]
+  }
+]

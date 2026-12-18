@@ -1,0 +1,77 @@
+[
+  {
+    "slug": "circulatory",
+    "name": "Circulatory system",
+    "shortName": "Circulatory",
+    "description": "The heart, blood vessels, and blood move oxygen, nutrients, hormones, and wastes around the body.",
+    "overview": "The circulatory system works with the respiratory and lymphatic systems. The heart pumps blood; arteries carry blood away from the heart, veins return it, and capillaries allow exchange with tissues.",
+    "organs": [
+      { "name": "Heart", "note": "Pumps blood; cardiac muscle and electrical signaling coordinate rhythm." },
+      { "name": "Arteries", "note": "Carry blood away from the heart; often oxygen-rich except in the pulmonary circulation." },
+      { "name": "Veins", "note": "Return blood toward the heart; valves help prevent backflow." },
+      { "name": "Capillaries", "note": "Thin vessels where exchange with tissues occurs." },
+      { "name": "Blood", "note": "Plasma and cells; transports oxygen, nutrients, hormones, and waste." }
+    ],
+    "educatorNote": "Educational diagram only. Not a diagnostic tool; seek clinical care for symptoms."
+  },
+  {
+    "slug": "respiratory",
+    "name": "Respiratory system",
+    "shortName": "Respiratory",
+    "description": "The lungs and airways exchange oxygen and carbon dioxide between the body and the environment.",
+    "overview": "Air moves through the nose/mouth, pharynx, larynx, trachea, bronchi, and bronchioles to alveoli. Gas exchange occurs across thin membranes; the diaphragm and muscles help breathing.",
+    "organs": [
+      { "name": "Nose and mouth", "note": "Airway entry; conditioning of air." },
+      { "name": "Trachea", "note": "Windpipe supported by cartilage." },
+      { "name": "Bronchi and bronchioles", "note": "Conducting airways that branch into the lungs." },
+      { "name": "Alveoli", "note": "Tiny air sacs where gas exchange occurs." },
+      { "name": "Diaphragm", "note": "Major breathing muscle." }
+    ],
+    "educatorNote": "Educational diagram only. Breathing symptoms and respiratory conditions need clinical assessment."
+  },
+  {
+    "slug": "nervous",
+    "name": "Nervous system",
+    "shortName": "Nervous",
+    "description": "The brain, spinal cord, and nerves coordinate sensing, movement, thought, and regulation of body functions.",
+    "overview": "The central nervous system integrates information; the peripheral nervous system connects it with the body. Neurons transmit signals, and glia support and protect neural tissue.",
+    "organs": [
+      { "name": "Brain", "note": "Processing, control, memory, sensation, and emotion; highly organized regions and circuits." },
+      { "name": "Spinal cord", "note": "Conducts signals and mediates reflexes." },
+      { "name": "Neurons", "note": "Cells that transmit electrical and chemical signals." },
+      { "name": "Peripheral nerves", "note": "Connect the central nervous system with the body." },
+      { "name": "Glia", "note": "Support cells with diverse roles in neural function and protection." }
+    ],
+    "educatorNote": "Educational diagram only. Neurological symptoms need clinical assessment."
+  },
+  {
+    "slug": "skeletal",
+    "name": "Skeletal system",
+    "shortName": "Skeletal",
+    "description": "Bones, cartilage, ligaments, and joints provide structure, support, protection, and movement.",
+    "overview": "Bones support the body, protect organs, store minerals, and form blood cells in marrow. Joints and cartilage allow movement; muscles pull on bones to produce motion.",
+    "organs": [
+      { "name": "Bones", "note": "Rigid connective tissue; support and protection." },
+      { "name": "Cartilage", "note": "Flexible connective tissue at joints and other structures." },
+      { "name": "Joints", "note": "Interfaces where bones meet; movement and stability vary." },
+      { "name": "Ligaments", "note": "Connect bone to bone and support joints." },
+      { "name": "Bone marrow", "note": "Produces blood cells in some bones." }
+    ],
+    "educatorNote": "Educational diagram only. Pain, injury, and joint conditions need clinical assessment."
+  },
+  {
+    "slug": "digestive",
+    "name": "Digestive system",
+    "shortName": "Digestive",
+    "description": "The digestive tract and accessory organs break down food, absorb nutrients, and remove wastes.",
+    "overview": "Digestion begins in the mouth and continues through the stomach and small intestine. Absorption occurs mainly in the small intestine; the liver, pancreas, and gallbladder contribute digestive substances.",
+    "organs": [
+      { "name": "Mouth and esophagus", "note": "Mechanical and early chemical digestion; transport." },
+      { "name": "Stomach", "note": "Mixing and acidic digestion." },
+      { "name": "Small intestine", "note": "Major digestion and absorption." },
+      { "name": "Large intestine", "note": "Water absorption and waste formation." },
+      { "name": "Liver, pancreas, gallbladder", "note": "Accessory organs producing bile and enzymes." }
+    ],
+    "educatorNote": "Educational diagram only. Digestive symptoms and conditions need clinical assessment."
+  }
+]

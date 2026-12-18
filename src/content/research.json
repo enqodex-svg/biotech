@@ -1,0 +1,142 @@
+[
+  {
+    "slug": "cellular-senescence",
+    "title": "Cellular Senescence and Tissue Aging",
+    "topic": "Cell biology / aging",
+    "evidence": "established",
+    "summary": "Senescent cells cease dividing and can secrete bioactive factors. Senescence is context-dependent and can be protective or harmful.",
+    "whatKnown": "Senescence is a stable arrested state triggered by stress, damage, or developmental cues. Senescent cells can affect tissue function and immune signaling.",
+    "whatUncertain": "How much senescent-cell burden drives human aging, which cell types matter most, and how safely to remove them.",
+    "watchFor": "Human trials of senolytics and senomorphic approaches; biomarkers of response; long-term safety.",
+    "sources": [
+      "NIH National Institute on Aging — Aging and cellular senescence",
+      "Nature Reviews Molecular Cell Biology — Senescence"
+    ]
+  },
+  {
+    "slug": "senolytics",
+    "title": "Senolytics: Clearing Senescent Cells",
+    "topic": "Therapeutics / aging",
+    "evidence": "preclinical",
+    "summary": "Senolytics are candidate drugs that kill senescent cells. Most evidence comes from animal or cell models; human evidence is early and limited.",
+    "whatKnown": "Some senolytics reduce senescent cell burden in preclinical models and can improve some functional outcomes in animals.",
+    "whatUncertain": "Which senescent populations are targetable in humans, dosing, delivery, off-target effects, and whether benefits outweigh risks.",
+    "watchFor": "Registered clinical trials, independent replication, biomarkers, and long-term safety data.",
+    "sources": [
+      "Nature Reviews Drug Discovery — Senolytics",
+      "ClinicalTrials.gov — senolytic trials"
+    ]
+  },
+  {
+    "slug": "partial-reprogramming",
+    "title": "Partial Reprogramming and Cell Identity",
+    "topic": "Epigenetics / regenerative medicine",
+    "evidence": "preclinical",
+    "summary": "Controlled partial reprogramming can alter cell state in models, but complete reprogramming carries serious risks and human applications are not established.",
+    "whatKnown": "Expression of reprogramming factors can induce pluripotency or alter cell identity; partial approaches are being explored to improve tissue function.",
+    "whatUncertain": "How to control duration, dosage, and targeting; risk of cancer, loss of identity, and immune responses.",
+    "watchFor": "Delivery safety, reversible systems, animal safety, and first-in-human data only when ethically and scientifically justified.",
+    "sources": [
+      "Cell — reprogramming papers",
+      "NIH — Stem cell and reprogramming resources"
+    ]
+  },
+  {
+    "slug": "telomeres",
+    "title": "Telomeres, Telomerase, and Aging",
+    "topic": "Chromatin / aging",
+    "evidence": "established",
+    "summary": "Telomeres protect chromosome ends and shorten with some divisions; telomerase can extend them. Telomere biology is important, but it is not a standalone explanation of aging.",
+    "whatKnown": "Telomeres and telomerase are essential for chromosome maintenance; dysfunction is linked to disease and cancer.",
+    "whatUncertain": "Whether telomere length is a useful clinical biomarker, and whether manipulating it improves healthspan without increasing cancer risk.",
+    "watchFor": "Human genetic studies, clinical trials, and long-term safety of telomerase-related approaches.",
+    "sources": [
+      "NIH — Telomere resources",
+      "Nature Reviews Genetics — Telomeres"
+    ]
+  },
+  {
+    "slug": "dna-repair",
+    "title": "DNA Repair and Genomic Instability",
+    "topic": "Genetics / aging",
+    "evidence": "established",
+    "summary": "Cells have multiple DNA repair pathways. Defects can cause disease and cancer; repair capacity declines with age in complex ways.",
+    "whatKnown": "DNA repair recognizes and corrects different types of damage. Repair deficiency can cause genomic instability and inherited disorders.",
+    "whatUncertain": "How repair changes across human tissues and ages, and whether enhancing repair is safe and effective.",
+    "watchFor": "Genetic studies, biomarkers, and interventions that improve repair without promoting mutation or cancer.",
+    "sources": [
+      "Nature Reviews Molecular Cell Biology — DNA repair",
+      "NIH — DNA repair resources"
+    ]
+  },
+  {
+    "slug": "stem-cell-rejuvenation",
+    "title": "Stem Cell Exhaustion and Rejuvenation",
+    "topic": "Stem cells / aging",
+    "evidence": "preclinical",
+    "summary": "Stem cell function can decline with age in some tissues. Strategies to improve stem cell performance are studied, but many remain experimental.",
+    "whatKnown": "Stem cell niches and regulators influence maintenance and regeneration; aging can alter niche signals and stem cell function.",
+    "whatUncertain": "Whether rejuvenation can restore function safely, which cell populations matter, and how to avoid cancer or malformed tissue.",
+    "watchFor": "Preclinical models, human tissue studies, and trials with functional endpoints and safety monitoring.",
+    "sources": [
+      "Nature Reviews Stem Cell — Stem cell aging",
+      "ISSCR — Stem cell research"
+    ]
+  },
+  {
+    "slug": "mitochondrial-aging",
+    "title": "Mitochondrial Dysfunction and Aging",
+    "topic": "Metabolism / aging",
+    "evidence": "established",
+    "summary": "Mitochondria are central to energy production and signaling. Mitochondrial dysfunction is associated with aging and disease, but causality and intervention targets are complex.",
+    "whatKnown": "Mitochondrial DNA damage, respiration, and signaling can affect cell and organism health; mitochondria interact with metabolism and inflammation.",
+    "whatUncertain": "Which mitochondrial changes are causal versus compensatory in humans, and whether mitochondrial-targeted therapies improve healthspan.",
+    "watchFor": "Human trials, biomarkers, and evidence on functional outcomes rather than surrogate markers alone.",
+    "sources": [
+      "Nature Reviews Molecular Cell Biology — Mitochondria and aging",
+      "NIH — Mitochondria"
+    ]
+  },
+  {
+    "slug": "biological-age-clocks",
+    "title": "Biological Age Clocks and Biomarkers",
+    "topic": "Biomarkers / aging",
+    "evidence": "uncertain",
+    "summary": "Epigenetic and other clocks estimate biological age, but their predictive validity and clinical utility vary and are not interchangeable with healthspan.",
+    "whatKnown": "Molecular clocks correlate with age and some age-related outcomes in cohorts; different clocks measure different biology.",
+    "whatUncertain": "Whether changing a clock indicates a causal benefit, whether it predicts individual outcomes, and how to standardize measurement.",
+    "watchFor": "Prospective studies, clinical endpoints, external validation, and regulatory frameworks for biomarkers.",
+    "sources": [
+      "Nature Aging — Biological clocks",
+      "FDA — Biomarker qualification"
+    ]
+  },
+  {
+    "slug": "organoids",
+    "title": "Organoids as Research Models",
+    "topic": "Cell biology / drug discovery",
+    "evidence": "preclinical",
+    "summary": "Organoids are self-organized 3D cell models that mimic some organ features. They are valuable for research but are not full organs.",
+    "whatKnown": "Organoids can model aspects of development, disease, and drug response in controlled systems.",
+    "whatUncertain": "How well they predict human responses, how to standardize them, and whether they can model vasculature, immunity, and full organ function.",
+    "watchFor": "Validation against human data, reproducibility, and regulatory acceptance in drug development.",
+    "sources": [
+      "Nature Reviews Molecular Cell Biology — Organoids",
+      "NIH — Organoids"
+    ]
+  },
+  {
+    "slug": "ai-aging-research",
+    "title": "AI in Aging and Biotechnology",
+    "topic": "Computational biology / AI",
+    "evidence": "established",
+    "summary": "AI can support analysis, prediction, and design in biology, but claims require robust data, external validation, and biological or clinical testing.",
+    "whatKnown": "Machine learning is used in genomics, imaging, protein structure, and drug discovery; performance depends on data quality and task design.",
+    "whatUncertain": "Whether AI models generalize across populations, whether predictions are causal, and how to govern bias, privacy, and clinical use.",
+    "watchFor": "External validation, prospective studies, regulatory guidance, and transparent reporting.",
+    "sources": [
+      "Nature Methods — Computational biology",
+      "FDA — Artificial intelligence in medical device/software guidance"
+    ]
+  }
+]

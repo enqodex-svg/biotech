@@ -1,0 +1,221 @@
+[
+  {
+    "slug": "charles-darwin",
+    "name": "Charles Darwin",
+    "birth": "1809",
+    "death": "1882",
+    "nationality": "British",
+    "field": "Natural selection and evolutionary biology",
+    "summary": "Darwin built the case for evolution by natural selection and transformed how biology understands life's diversity.",
+    "bio": "Darwin traveled on HMS Beagle and spent decades synthesizing observations, experiments, and correspondence. On the Origin of Species (1859) argued for common descent and natural selection; his work laid foundations for evolutionary biology.",
+    "discoveries": [
+      "Descent with modification and common ancestry",
+      "Natural selection as a mechanism of adaptation",
+      "Evidence from biogeography, fossils, and domesticated organisms"
+    ],
+    "publications": [
+      "On the Origin of Species (1859)",
+      "The Descent of Man (1871)"
+    ],
+    "timeline": [
+      { "year": "1809", "event": "Born in Shrewsbury, England" },
+      { "year": "1831–1836", "event": "Voyage of HMS Beagle" },
+      { "year": "1859", "event": "On the Origin of Species published" },
+      { "year": "1882", "event": "Died" }
+    ],
+    "whyMatters": "Evolution provides the framework for understanding biodiversity, antibiotic resistance, cancer, and the relationships among species.",
+    "evidence": "established"
+  },
+  {
+    "slug": "gregor-mendel",
+    "name": "Gregor Mendel",
+    "birth": "1822",
+    "death": "1884",
+    "nationality": "Austrian (Austrian Empire)",
+    "field": "Genetics and heredity",
+    "summary": "Mendel's experiments with pea plants established fundamental laws of inheritance.",
+    "bio": "Mendel bred pea plants and tracked discrete traits across generations. His work was largely ignored during his lifetime and later helped establish genetics as a science.",
+    "discoveries": [
+      "Law of segregation",
+      "Law of independent assortment",
+      "Discrete inheritance patterns for controlled crosses"
+    ],
+    "publications": [
+      "Experiments on Plant Hybridization (1866)"
+    ],
+    "timeline": [
+      { "year": "1822", "event": "Born in what is now the Czech Republic" },
+      { "year": "1856–1863", "event": "Pea-plant breeding experiments" },
+      { "year": "1866", "event": "Experiments on Plant Hybridization published" },
+      { "year": "1884", "event": "Died" }
+    ],
+    "whyMatters": "Mendel's laws remain foundational for genetics, breeding, and clinical inheritance, though many traits are more complex than simple Mendelian models.",
+    "evidence": "established"
+  },
+  {
+    "slug": "louis-pasteur",
+    "name": "Louis Pasteur",
+    "birth": "1822",
+    "death": "1895",
+    "nationality": "French",
+    "field": "Microbiology and immunology",
+    "summary": "Pasteur demonstrated microbial causes of fermentation and disease, developed pasteurization, and helped create vaccines.",
+    "bio": "Pasteur used experiments to challenge spontaneous generation and to study fermentation and spoilage. His work supported germ theory and led to pasteurization, vaccines, and advances in microbiology.",
+    "discoveries": [
+      "Evidence against spontaneous generation in fermentation/spoilage work",
+      "Pasteurization",
+      "Vaccines for anthrax and rabies (with collaborators/clinical work)",
+      "Germ theory contributions"
+    ],
+    "publications": [
+      "Studies on fermentation and spontaneous generation (1860s)",
+      "Research on rabies vaccine (1880s)"
+    ],
+    "timeline": [
+      { "year": "1822", "event": "Born in Dole, France" },
+      { "year": "1860s", "event": "Experiments on fermentation and spontaneous generation" },
+      { "year": "1864", "event": "Pasteurization associated with his work on wine/beer spoilage" },
+      { "year": "1885", "event": "Rabies vaccine trial in Joseph Meister" },
+      { "year": "1895", "event": "Died" }
+    ],
+    "whyMatters": "Germ theory and vaccination underpin modern medicine, food safety, and public health.",
+    "evidence": "established"
+  },
+  {
+    "slug": "rosalind-franklin",
+    "name": "Rosalind Franklin",
+    "birth": "1920",
+    "death": "1958",
+    "nationality": "British",
+    "field": "Biophysics and crystallography",
+    "summary": "Franklin's X-ray diffraction work provided critical evidence for the structure of DNA and advanced understanding of viruses and coal.",
+    "bio": "Franklin worked with Maurice Wilkins's team on X-ray diffraction of DNA. Her Photograph 51 and analysis were essential to the discovery of the DNA double-helix structure; she later made important contributions to viral structure.",
+    "discoveries": [
+      "X-ray diffraction evidence for DNA helical structure",
+      "Photograph 51",
+      "Work on viral structures and coal"
+    ],
+    "publications": [
+      "Molecular Configuration in Sodium Thymonucleate (Nature, 1953)",
+      "X-ray diffraction studies of DNA"
+    ],
+    "timeline": [
+      { "year": "1920", "event": "Born in London" },
+      { "year": "1951–1953", "event": "X-ray diffraction work on DNA" },
+      { "year": "1953", "event": "Nature papers on DNA structure published" },
+      { "year": "1958", "event": "Died" }
+    ],
+    "whyMatters": "Her work is a central part of the history of molecular biology and a case study in credit, collaboration, and scientific data.",
+    "evidence": "established"
+  },
+  {
+    "slug": "jennifer-doudna",
+    "name": "Jennifer Doudna",
+    "birth": "1964",
+    "death": null,
+    "nationality": "American",
+    "field": "Biochemistry and CRISPR",
+    "summary": "Doudna and Charpentier helped transform CRISPR into a programmable genome-editing tool.",
+    "bio": "Doudna studied RNA and bacterial immune systems. With Emmanuelle Charpentier, she helped show that Cas9 could be directed by a guide RNA to cut specified DNA sequences, enabling genome editing.",
+    "discoveries": [
+      "CRISPR-Cas9 programmable DNA cutting",
+      "RNA-guided genome editing",
+      "Foundational work on CRISPR biology and translation"
+    ],
+    "publications": [
+      "Jinek et al., Science (2012) — programmable dual-RNA-guided DNA endonuclease",
+      "Doudna & Charpentier, Science (2014) — reprogramming CRISPR-Cas9"
+    ],
+    "timeline": [
+      { "year": "1964", "event": "Born in Washington, D.C." },
+      { "year": "2012", "event": "CRISPR-Cas9 programmable editing published" },
+      { "year": "2020", "event": "Nobel Prize in Chemistry with Emmanuelle Charpentier" },
+      { "year": "Present", "event": "Research and responsible innovation in genome editing" }
+    ],
+    "whyMatters": "CRISPR has become a foundational research tool and is being explored for therapies, with major safety and ethical questions.",
+    "evidence": "established"
+  },
+  {
+    "slug": "emmanuelle-charpentier",
+    "name": "Emmanuelle Charpentier",
+    "birth": "1968",
+    "death": null,
+    "nationality": "French",
+    "field": "Microbiology and CRISPR",
+    "summary": "Charpentier's work on bacterial RNA systems helped enable the programmable CRISPR-Cas9 editing tool.",
+    "bio": "Charpentier studied bacterial virulence and RNA. She collaborated with Jennifer Doudna to develop a simplified CRISPR-Cas9 system with a single guide RNA, a breakthrough for genome editing.",
+    "discoveries": [
+      "CRISPR-Cas9 programmable editing",
+      "Bacterial RNA and CRISPR biology",
+      "Translation of CRISPR technology for research and medicine"
+    ],
+    "publications": [
+      "Jinek et al., Science (2012) — programmable dual-RNA-guided DNA endonuclease",
+      "Makarova et al. and related CRISPR biology work"
+    ],
+    "timeline": [
+      { "year": "1968", "event": "Born in France" },
+      { "year": "2012", "event": "CRISPR-Cas9 programmable editing published" },
+      { "year": "2020", "event": "Nobel Prize in Chemistry with Jennifer Doudna" },
+      { "year": "Present", "event": "Research and innovation in CRISPR" }
+    ],
+    "whyMatters": "Her work helped turn a bacterial immune system into a broadly useful genome-editing platform.",
+    "evidence": "established"
+  },
+  {
+    "slug": "shinya-yamanaka",
+    "name": "Shinya Yamanaka",
+    "birth": "1962",
+    "death": null,
+    "nationality": "Japanese",
+    "field": "Stem cell biology and reprogramming",
+    "summary": "Yamanaka showed that a small set of factors could reprogram adult cells into pluripotent stem cells.",
+    "bio": "Yamanaka led work on induced pluripotent stem cells. In 2006, his team showed that four transcription factors could reprogram mouse fibroblasts into pluripotent stem cells; later work extended the approach to human cells.",
+    "discoveries": [
+      "Induced pluripotent stem cells (iPSCs)",
+      "Reprogramming with defined transcription factors",
+      "Applications in disease modeling and regenerative research"
+    ],
+    "publications": [
+      "Takahashi & Yamanaka, Cell (2006) — induction of pluripotent stem cells",
+      "Takahashi et al., Cell (2007) — human iPSCs"
+    ],
+    "timeline": [
+      { "year": "1962", "event": "Born in Osaka, Japan" },
+      { "year": "2006", "event": "Mouse iPSCs published" },
+      { "year": "2007", "event": "Human iPSCs published" },
+      { "year": "2012", "event": "Nobel Prize in Physiology or Medicine" },
+      { "year": "Present", "event": "Research on reprogramming and regenerative medicine" }
+    ],
+    "whyMatters": "iPSCs enable patient-specific disease modeling and are central to regenerative medicine research, with safety and control challenges.",
+    "evidence": "established"
+  },
+  {
+    "slug": "elizabeth-blackburn",
+    "name": "Elizabeth Blackburn",
+    "birth": "1945",
+    "death": null,
+    "nationality": "Australian-American",
+    "field": "Molecular biology and telomeres",
+    "summary": "Blackburn co-discovered telomeres and telomerase, linking chromosome ends to aging and cancer biology.",
+    "bio": "Blackburn worked with Carol Greider and Jack Szostak on telomeres and telomerase. The work showed how chromosome ends are protected and extended, with major implications for cell aging and cancer.",
+    "discoveries": [
+      "Telomere biology",
+      "Telomerase discovery/activity",
+      "Links between chromosome ends, aging, and cancer"
+    ],
+    "publications": [
+      "Greider & Blackburn, Cell (1985) — telomerase enzyme",
+      "Blackburn & Gall (1978) — telomere sequence studies"
+    ],
+    "timeline": [
+      { "year": "1945", "event": "Born in Australia" },
+      { "year": "1978", "event": "Telomere sequence work" },
+      { "year": "1985", "event": "Telomerase enzyme reported with Carol Greider" },
+      { "year": "2009", "event": "Nobel Prize in Physiology or Medicine" },
+      { "year": "Present", "event": "Research and advocacy in telomere/aging biology" }
+    ],
+    "whyMatters": "Telomeres and telomerase are central to chromosome maintenance, aging research, and cancer biology.",
+    "evidence": "established"
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "slug": "cell",
+    "term": "Cell",
+    "category": "Cell biology",
+    "definition": "The basic structural and functional unit of life.",
+    "explanation": "Cells are membrane-bounded units that carry out metabolism, growth, response, and reproduction. Prokaryotic and eukaryotic cells differ in organization; eukaryotic cells contain membrane-bound organelles.",
+    "applications": ["Medicine", "Biotechnology", "Tissue engineering"],
+    "related": ["Cell membrane", "Organelle", "Cell cycle"],
+    "references": ["MedlinePlus — Cell", "Nature Scitable — Cell structure"],
+    "evidence": "established"
+  },
+  {
+    "slug": "dna",
+    "term": "DNA",
+    "category": "Genetics",
+    "definition": "A nucleic acid that stores hereditary information in a double-helix code.",
+    "explanation": "DNA consists of nucleotides with bases A, T, G, and C. Complementary base pairing allows replication and inheritance. Genes are functional sequences within DNA.",
+    "applications": ["Genetic testing", "Forensics", "Synthetic biology"],
+    "related": ["Gene", "RNA", "Genome"],
+    "references": ["Nature Scitable — DNA", "NIH — Genetics"],
+    "evidence": "established"
+  },
+  {
+    "slug": "rna",
+    "term": "RNA",
+    "category": "Molecular biology",
+    "definition": "A nucleic acid involved in coding, regulation, and expression of genetic information.",
+    "explanation": "RNA is usually single-stranded and uses uracil instead of thymine. Messenger RNA carries coding information; transfer RNA delivers amino acids; ribosomal RNA forms part of the ribosome. Many RNAs regulate gene activity.",
+    "applications": ["mRNA vaccines", "Research tools", "Therapeutics"],
+    "related": ["DNA", "Protein", "Transcription"],
+    "references": ["Nature Scitable — RNA", "NIH — RNA"],
+    "evidence": "established"
+  },
+  {
+    "slug": "gene",
+    "term": "Gene",
+    "category": "Genetics",
+    "definition": "A segment of DNA that contains information for a functional product, often a protein or RNA.",
+    "explanation": "Genes are units of heredity, but traits are usually influenced by many genes and the environment. Gene expression is regulated in space and time.",
+    "applications": ["Medicine", "Agriculture", "Functional genomics"],
+    "related": ["DNA", "Genetics", "Epigenetics"],
+    "references": ["NIH — Genes and disease", "Nature Scitable — Gene"],
+    "evidence": "established"
+  },
+  {
+    "slug": "chromosome",
+    "term": "Chromosome",
+    "category": "Genetics",
+    "definition": "A thread-like structure of DNA and protein that carries genetic information.",
+    "explanation": "Chromosomes package and organize DNA. Humans typically have 23 pairs of chromosomes. Chromosome structure and segregation are central to cell division and inheritance.",
+    "applications": ["Genetic testing", "Cancer biology", "Reproductive medicine"],
+    "related": ["DNA", "Cell division", "Genome"],
+    "references": ["NIH — Chromosomes", "MedlinePlus — Chromosome"],
+    "evidence": "established"
+  },
+  {
+    "slug": "crispr",
+    "term": "CRISPR",
+    "category": "Genome editing",
+    "definition": "A genome-editing technology adapted from a bacterial adaptive immune system.",
+    "explanation": "CRISPR uses a guide RNA to direct a nuclease, such as Cas9, to a DNA sequence. The resulting break is repaired by the cell, which can disrupt a gene or allow template-directed editing.",
+    "applications": ["Research", "Therapeutics", "Agriculture"],
+    "related": ["Gene editing", "Guide RNA", "Cas9"],
+    "references": ["NIH — Genome editing", "WHO — Genome editing governance"],
+    "evidence": "established"
+  },
+  {
+    "slug": "epigenetics",
+    "term": "Epigenetics",
+    "category": "Gene regulation",
+    "definition": "Heritable-like chemical and structural marks that influence gene activity without changing the DNA sequence.",
+    "explanation": "Epigenetic marks include DNA methylation and histone modifications. They affect chromatin accessibility and gene expression. Patterns can change during development and in response to environment and aging.",
+    "applications": ["Medicine", "Agriculture", "Aging research"],
+    "related": ["Chromatin", "Gene expression", "Stem cell"],
+    "references": ["Nature Reviews Genetics — Epigenetics", "NIH — Epigenetics"],
+    "evidence": "established"
+  },
+  {
+    "slug": "stem-cell",
+    "term": "Stem cell",
+    "category": "Cell biology",
+    "definition": "An unspecialized cell with self-renewal capacity and the potential to produce specialized cells.",
+    "explanation": "Stem cells vary in potency: totipotent, pluripotent, multipotent, and unipotent. Niches and signals regulate self-renewal and differentiation. Some stem cell therapies are established; many applications remain investigational.",
+    "applications": ["Transplants", "Disease modeling", "Regenerative medicine"],
+    "related": ["Differentiation", "Induced pluripotent stem cell", "Regenerative medicine"],
+    "references": ["NIH — Stem cell information", "ISSCR — Stem cell facts"],
+    "evidence": "established"
+  },
+  {
+    "slug": "senescence",
+    "term": "Cellular senescence",
+    "category": "Aging",
+    "definition": "A stable state of irreversible cell cycle arrest, often with a secretory phenotype.",
+    "explanation": "Senescent cells can stop dividing and release signals that affect neighbours and the tissue microenvironment. Senescence can be protective or harmful depending on context and duration.",
+    "applications": ["Aging research", "Cancer biology", "Regenerative medicine"],
+    "related": ["Senolytic", "Telomere", "Chronic inflammation"],
+    "references": ["Nature Reviews Molecular Cell Biology — Senescence", "NIH — Aging"],
+    "evidence": "established"
+  },
+  {
+    "slug": "telomere",
+    "term": "Telomere",
+    "category": "Aging",
+    "definition": "A repetitive protective sequence at the end of a chromosome.",
+    "explanation": "Telomeres help protect chromosome ends from degradation and fusion. They can shorten with cell divisions; telomerase can extend them in some cells. Telomere length is one aspect of aging, not a complete explanation.",
+    "applications": ["Aging research", "Cancer biology", "Cell biology"],
+    "related": ["Senescence", "Telomerase", "DNA repair"],
+    "references": ["NIH — Telomeres", "Nature Reviews Genetics — Telomeres"],
+    "evidence": "established"
+  },
+  {
+    "slug": "senolytic",
+    "term": "Senolytic",
+    "category": "Aging",
+    "definition": "A compound or strategy that selectively clears senescent cells.",
+    "explanation": "Senolytics are studied as a way to reduce senescent cell burden. Most evidence is preclinical; human trials are limited and safety/efficacy depend on the agent and context.",
+    "applications": ["Aging research", "Age-related disease"],
+    "related": ["Senescence", "Healthspan", "Clinical trial"],
+    "references": ["Nature Reviews Drug Discovery — Senolytics", "ClinicalTrials.gov"],
+    "evidence": "preclinical"
+  },
+  {
+    "slug": "reprogramming",
+    "term": "Reprogramming",
+    "category": "Stem cells",
+    "definition": "The process of changing cell identity, often by inducing pluripotency or altering gene expression.",
+    "explanation": "Reprogramming can produce induced pluripotent stem cells or alter cell state. Complete reprogramming carries risks; controlled partial approaches are investigational. Safety and identity must be tightly controlled.",
+    "applications": ["Regenerative medicine", "Disease modeling", "Research"],
+    "related": ["Stem cell", "Epigenetics", "Yamanaka factors"],
+    "references": ["Cell — Yamanaka reprogramming papers", "NIH — Stem cells"],
+    "evidence": "preclinical"
+  },
+  {
+    "slug": "protein",
+    "term": "Protein",
+    "category": "Molecular biology",
+    "definition": "A large molecule made of amino acids that performs many cellular functions.",
+    "explanation": "Proteins can be enzymes, structural components, signals, receptors, and carriers. Function depends on amino-acid sequence, folding, modifications, and interactions.",
+    "applications": ["Drug targets", "Biotechnology", "Diagnostics"],
+    "related": ["Amino acid", "Enzyme", "Structure"],
+    "references": ["Nature Scitable — Protein", "NIH — Protein"],
+    "evidence": "established"
+  },
+  {
+    "slug": "enzyme",
+    "term": "Enzyme",
+    "category": "Biochemistry",
+    "definition": "A protein or RNA that catalyzes a biochemical reaction.",
+    "explanation": "Enzymes lower activation energy and increase reaction rates. Specificity and regulation depend on structure, cofactors, and cellular conditions. Enzyme dysfunction can contribute to disease.",
+    "applications": ["Biotechnology", "Medicine", "Diagnostics"],
+    "related": ["Protein", "Metabolism", "Cofactor"],
+    "references": ["Nature Scitable — Enzyme", "NIH — Enzymes"],
+    "evidence": "established"
+  },
+  {
+    "slug": "bioinformatics",
+    "term": "Bioinformatics",
+    "category": "Computational biology",
+    "definition": "The use of computational methods to analyze biological data.",
+    "explanation": "Bioinformatics covers sequence analysis, assembly, annotation, structural prediction, and data integration. Results depend on data quality, statistical assumptions, and validation.",
+    "applications": ["Genomics", "Drug discovery", "Clinical genomics"],
+    "related": ["Data science", "Machine learning", "Genome"],
+    "references": ["Nature Reviews Genetics — Bioinformatics", "NIH — Bioinformatics"],
+    "evidence": "established"
+  },
+  {
+    "slug": "immunotherapy",
+    "term": "Immunotherapy",
+    "category": "Immunology",
+    "definition": "A treatment that harnesses or modulates the immune system.",
+    "explanation": "Approaches include checkpoint inhibitors, CAR-T cells, vaccines, and cytokines. Effects vary by disease and context; immune-related adverse events and patient selection are important.",
+    "applications": ["Cancer", "Autoimmune disease", "Infectious disease"],
+    "related": ["Immune checkpoint", "CAR-T", "Vaccine"],
+    "references": ["NIH — Immunotherapy", "FDA — Cancer immunotherapy"],
+    "evidence": "human"
+  },
+  {
+    "slug": "mrna",
+    "term": "mRNA",
+    "category": "Molecular biology",
+    "definition": "Messenger RNA that carries genetic instructions for protein synthesis.",
+    "explanation": "mRNA is transcribed from DNA and translated by ribosomes. Engineered mRNA can be used in vaccines and therapies; stability, delivery, and immune responses are important design factors.",
+    "applications": ["Vaccines", "Therapeutics", "Research"],
+    "related": ["RNA", "Translation", "Vaccine"],
+    "references": ["NIH — mRNA vaccines", "WHO — mRNA vaccines"],
+    "evidence": "human"
+  },
+  {
+    "slug": "organoid",
+    "term": "Organoid",
+    "category": "Cell biology",
+    "definition": "A lab-grown, three-dimensional cell cluster that mimics some features of an organ.",
+    "explanation": "Organoids are derived from stem cells or other cells and self-organize. They are useful for research and disease modeling, but they are not full organs and have limitations in vasculature, maturity, and standardization.",
+    "applications": ["Disease modeling", "Drug testing", "Regenerative research"],
+    "related": ["Stem cell", "Tissue engineering", "Organ"],
+    "references": ["Nature Reviews Molecular Cell Biology — Organoids", "NIH — Organoids"],
+    "evidence": "preclinical"
+  },
+  {
+    "slug": "biomarker",
+    "term": "Biomarker",
+    "category": "Diagnostics",
+    "definition": "A measurable indicator of biological processes, disease, or treatment response.",
+    "explanation": "Biomarkers can be molecular, cellular, imaging, or physiological. A good biomarker needs validated relevance, reliability, and clinical utility; not every association is a useful biomarker.",
+    "applications": ["Diagnostics", "Drug development", "Aging research"],
+    "related": ["Biological age", "Clinical trial", "Diagnostic"],
+    "references": ["NIH — Biomarkers", "FDA — Biomarker qualification"],
+    "evidence": "human"
+  },
+  {
+    "slug": "cryopreservation",
+    "term": "Cryopreservation",
+    "category": "Biotechnology",
+    "definition": "Storing biological material at very low temperatures to slow or halt biological activity.",
+    "explanation": "Cryopreservation is used for cells, tissues, and reproductive material. Cryoprotectants, cooling rates, and warming affect survival. Whole-body human cryopreservation remains speculative and is not a proven route to revival.",
+    "applications": ["Reproductive medicine", "Biobanking", "Research"],
+    "related": ["Ice formation", "Viability", "Cryobiology"],
+    "references": ["NIH — Cryobiology", "Cryobiology journals"],
+    "evidence": "speculative"
+  }
+]
