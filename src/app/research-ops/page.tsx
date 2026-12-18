@@ -31,6 +31,7 @@ function sourceTypeLabel(item: Phase3Candidate) {
 export default function ResearchOpsPage() {
   const pending = queue.items.filter((item) => item.review_status === "pending").slice(0, 4);
   const errors = [...(candidates.errors ?? []), ...(trials.errors ?? [])];
+  const preserved = Boolean(candidates.preserved_from_previous_run);
 
   return (
     <section className="section">
@@ -121,6 +122,16 @@ export default function ResearchOpsPage() {
             </p>
           </div>
         </div>
+
+        {preserved && (
+          <div className="mt-6 rounded-2xl border border-cyan-400/30 bg-cyan-400/10 p-4 text-sm">
+            <strong>Source outage handled safely</strong>
+            <p className="mt-1">
+              Fresh fetches were unavailable, so the previous candidate queue was preserved instead of
+              being emptied. Refresh again when Europe PMC/ClinicalTrials.gov recover.
+            </p>
+          </div>
+        )}
 
         {errors.length > 0 && (
           <div className="mt-6 rounded-2xl border border-amber-400/30 bg-amber-400/10 p-4 text-sm">

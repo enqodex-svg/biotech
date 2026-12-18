@@ -86,10 +86,10 @@ def summarize_abstract(abstract: str | None) -> tuple[str, str]:
         return "", "metadata_only"
     text = clean(abstract, 2400)
     sentences = re.split(r"(?<=[.!?])\s+", text)
-    summary = " ".join(sentences[:2]).strip()
+    summary = " ".join(sentences[:3]).strip()
     if not summary:
         summary = text[:500]
-    return clean(summary, 900), "abstract_extract"
+    return clean(summary, 1200), "abstract_extract"
 
 
 def dedupe_key(item: dict[str, Any]) -> str:
@@ -228,6 +228,15 @@ def main() -> int:
     run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     candidates: dict[str, dict[str, Any]] = {}
     errors: list[str] = []
+    previous_path = DATA / "phase3_candidates.json"
+    previous_items: list[dict[str, Any]] = []
+    if previous_path.exists():
+        try:
+            previous = json.loads(previous_path.read_text(encoding="utf-8"))
+            if isinstance(previous.get("items"), list):
+                previous_items = previous["items"]
+        except Exception:
+            previous_items = []
 
     for category, query in QUERIES.items():
         try:
@@ -244,6 +253,12 @@ def main() -> int:
         key=lambda item: (item.get("source_type") == "preprint", item.get("published_at") or ""),
     )
     selected = ordered[: args.max_candidates]
+
+    preserved = False
+    if not selected and previous_items:
+        selected = previous_items[: args.max_candidates]
+        preserved = True
+        errors.append("No fresh candidates; preserved previous queue to avoid emptying it during a source outage.")
 
     trials: dict[str, dict[str, Any]] = {}
     for term in TRIAL_TERMS:
@@ -262,6 +277,7 @@ def main() -> int:
         "count": len(selected),
         "items": selected,
         "errors": errors,
+        "preserved_from_previous_run": preserved,
     }
     trial_data = {
         "generated_at": now(),

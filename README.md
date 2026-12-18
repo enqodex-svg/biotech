@@ -63,8 +63,9 @@ python3 scripts/review.py reject <candidate-id> --note "not relevant"
 The pipeline pulls Europe PMC metadata/abstracts and ClinicalTrials.gov records, strips HTML,
 deduplicates by DOI/PMID/title, creates extractive summaries (or marks metadata-only items), and
 writes `src/data/phase3_candidates.json`, `phase3_review_queue.json`, `phase3_trials.json`,
-`phase3_approved.json`, and `phase3_digest.json`. Approval is a human action; only approved records
-appear on `/digest/`. Trial records are registry snapshots, not recommendations.
+`phase3_approved.json`, and `phase3_digest.json`. If a fresh fetch returns no candidates while an
+existing queue exists, the pipeline preserves the previous queue and records the source outage
+instead of emptying it. Approval is a human action; only approved records appear on `/digest/`. Trial records are registry snapshots, not recommendations.
 
 `.github/workflows/research-pipeline.yml` runs daily and on manual dispatch, then uploads the prepared
 records as an artifact. It does not commit or publish. Use the review CLI and a normal deploy when you

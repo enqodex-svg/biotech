@@ -164,6 +164,7 @@ export interface Phase3Batch {
   count: number;
   items: Phase3Candidate[];
   errors?: string[];
+  preserved_from_previous_run?: boolean;
 }
 
 export interface Phase3Trial {
