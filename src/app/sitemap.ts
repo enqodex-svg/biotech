@@ -14,10 +14,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const simulationRoutes = simulations.map((simulation) => `/simulations/${simulation.slug}/`);
   const anatomyRoutes = anatomySystems.map((system) => `/anatomy/${system.slug}/`);
 
-  return [...staticRoutes, ...lessonRoutes, ...termRoutes, ...scientistRoutes, ...researchRoutes, ...simulationRoutes, ...anatomyRoutes].map(
-    (route) => ({
-      url: `${baseUrl}/${route}`.replace(/\/$/, "") + "/",
-      lastModified: new Date(),
-    })
-  );
+  const routes = [...staticRoutes, ...lessonRoutes, ...termRoutes, ...scientistRoutes, ...researchRoutes, ...simulationRoutes, ...anatomyRoutes];
+  return routes.map((route) => {
+    const path = route.replace(/^\/+|\/+$/g, "");
+    const url = `${baseUrl.replace(/\/$/, "")}/${path ? `${path}/` : ""}`;
+    return { url, lastModified: new Date() };
+  });
 }
