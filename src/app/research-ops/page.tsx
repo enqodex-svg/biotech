@@ -62,9 +62,9 @@ export default function ResearchOpsPage() {
           <p className="mt-1 text-sm">
             1. The pipeline fetches metadata and abstracts. 2. It strips HTML and creates an extractive
             summary from the abstract; if no abstract exists, it records a metadata-only item. 3.
-            Deduplication uses DOI, PMID, or normalized title. 4. A reviewer approves or rejects each
-            candidate with a note. 5. Only approved items are written to the digest. Trial records are
-            registry snapshots and are not recommendations.
+            Deduplication uses DOI, PMID, or normalized title. 4. A reviewer approves or rejects each candidate with a note. 5. Only approved items are written to the digest. Trial records are
+            registry snapshots and are not recommendations. The scheduled workflow can auto-approve
+            all pending candidates and deploy; preprint labels remain intact.
           </p>
         </div>
 
