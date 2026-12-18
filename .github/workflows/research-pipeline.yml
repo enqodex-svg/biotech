@@ -1,4 +1,4 @@
-name: Research pipeline (prepare only)
+name: Research pipeline, auto-approve, deploy
 
 on:
   schedule:
@@ -6,28 +6,69 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: research-pipeline-deploy
+  cancel-in-progress: false
 
 jobs:
-  prepare:
+  publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
       - name: Run research and trial pipeline
         run: python3 scripts/research_pipeline.py --max-candidates 15 --max-trials 12
-      - name: Upload prepared records
-        uses: actions/upload-artifact@v4
+
+      - name: Auto-approve all pending candidates
+        run: python3 scripts/review.py approve-all --reviewer auto-pipeline --note "Auto-approved by scheduled workflow at owner request"
+
+      - name: Commit approved records
+        run: |
+          git config user.name "Nikhil Gupta"
+          git config user.email "enqodex@gmail.com"
+          git pull --rebase origin main
+          git add src/data/phase3_candidates.json src/data/phase3_review_queue.json src/data/phase3_approved.json src/data/phase3_digest.json src/data/phase3_trials.json
+          if git diff --cached --quiet; then
+            echo "No data changes to commit"
+          else
+            git commit -m "Auto-approve Phase 3 research [skip deploy]"
+            git push
+          fi
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build static site
+        run: npm run build
+        env:
+          NEXT_BASE_PATH: /biotech
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
         with:
-          name: phase3-research-${{ github.run_id }}
-          path: |
-            src/data/phase3_candidates.json
-            src/data/phase3_review_queue.json
-            src/data/phase3_trials.json
-            src/data/phase3_approved.json
-            src/data/phase3_digest.json
-          if-no-files-found: warn
-          retention-days: 30
+          path: out
+
+      - name: Deploy to GitHub Pages
+        uses: actions/deploy-pages@v4

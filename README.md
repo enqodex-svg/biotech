@@ -65,11 +65,13 @@ deduplicates by DOI/PMID/title, creates extractive summaries (or marks metadata-
 writes `src/data/phase3_candidates.json`, `phase3_review_queue.json`, `phase3_trials.json`,
 `phase3_approved.json`, and `phase3_digest.json`. If a fresh fetch returns no candidates while an
 existing queue exists, the pipeline preserves the previous queue and records the source outage
-instead of emptying it. Approval is a human action; only approved records appear on `/digest/`. Trial records are registry snapshots, not recommendations.
+instead of emptying it. Approval records move candidates into the digest; the scheduled workflow
+auto-approves new pending candidates as requested. Trial records are registry snapshots, not recommendations.
 
-`.github/workflows/research-pipeline.yml` runs daily and on manual dispatch, then uploads the prepared
-records as an artifact. It does not commit or publish. Use the review CLI and a normal deploy when you
-approve new content.
+`.github/workflows/research-pipeline.yml` runs daily and on manual dispatch, auto-approves every
+pending candidate, commits the approved records, and deploys the site. This is the automatic mode
+you requested; it is intentionally broad. If you later need human review for new items, change the
+workflow to stop after `review.py list` or filter by source type before approval.
 
 Pages: `/research-ops/`, `/digest/`, `/admin/review/` (noindex), and `/trials/` (registry snapshot plus
 local notes).

@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Editorial review for Phase 3 candidates.
 
-Only a human-reviewed record can move a candidate into the public digest.
+Approved records move a candidate into the public digest. The scheduled workflow may
+auto-approve new candidates when the owner has enabled that mode.
 """
 from __future__ import annotations
 
@@ -56,6 +57,10 @@ def main() -> int:
 
     sub.add_parser("list", help="List the review queue")
 
+    approve_all = sub.add_parser("approve-all", help="Approve every pending candidate")
+    approve_all.add_argument("--note", default="Auto-approved by scheduled workflow")
+    approve_all.add_argument("--reviewer", default="auto-pipeline")
+
     approve = sub.add_parser("approve", help="Approve a candidate into the public digest")
     approve.add_argument("candidate_id")
     approve.add_argument("--note", default="")
@@ -74,6 +79,49 @@ def main() -> int:
         print(f"Review queue: {len(items)}")
         for item in items:
             print(f"{item.get('id', '?')} | {item.get('review_status', 'pending')} | {item.get('title', '')[:120]}")
+        return 0
+
+    if args.command == "approve-all":
+        approved = load("phase3_approved.json", {"generated_at": now(), "count": 0, "items": []})
+        approved_items = approved.get("items")
+        if not isinstance(approved_items, list):
+            approved_items = []
+        approved_ids = {item.get("id") for item in approved_items if isinstance(item, dict)}
+
+        queue = load("phase3_review_queue.json", {"items": []})
+        queue_items = queue.get("items", [])
+        pending = [
+            item for item in queue_items
+            if isinstance(item, dict) and item.get("id") not in approved_ids and item.get("review_status") == "pending"
+        ]
+
+        for match in pending:
+            approved_item = dict(match)
+            approved_item["review_status"] = "approved"
+            approved_item["reviewed_at"] = now()
+            approved_item["reviewed_by"] = args.reviewer
+            approved_item["review_note"] = args.note
+            approved_items.append(approved_item)
+            approved_ids.add(approved_item["id"])
+
+        if pending:
+            approved["count"] = len(approved_items)
+            approved["items"] = approved_items
+            save("phase3_approved.json", approved)
+
+            candidates = load("phase3_candidates.json", {"items": []})
+            candidate_items = candidates.get("items", [])
+            candidates["items"] = [item for item in candidate_items if item.get("id") not in approved_ids]
+            candidates["count"] = len(candidates["items"])
+            save("phase3_candidates.json", candidates)
+
+            queue["items"] = [item for item in queue_items if item.get("id") not in approved_ids]
+            queue["count"] = len(queue["items"])
+            save("phase3_review_queue.json", queue)
+
+        refresh_outputs()
+        print(f"Auto-approved: {len(pending)}")
+        print(f"Approved total: {approved.get('count', 0)} | Queue: {len(queue.get('items', []))}")
         return 0
 
     candidates = load("phase3_candidates.json", {"items": []})
