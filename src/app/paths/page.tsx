@@ -19,7 +19,7 @@ export default function PathsPage() {
         </p>
         <div className="mt-4 flex flex-wrap gap-2">
           <Link href="/dashboard/" className="btn btn-primary">
-            Take the 3-question diagnostic
+            Take the short diagnostic
           </Link>
           <Link href="/simulations/" className="btn btn-ghost">
             Explore simulations

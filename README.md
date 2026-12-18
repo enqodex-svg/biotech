@@ -90,7 +90,7 @@ local notes).
   and research notes against the question, returns a short grounded summary, shows source links
   and evidence labels, and refuses personalized medical advice. It uses the site's content only;
   it is not an external-language-model endpoint and does not invent claims.
-- `/dashboard/` has a three-question diagnostic (goal + experience), stores the selected profile in
+- `/dashboard/` has a short diagnostic (goal + experience), stores the selected profile in
   `localStorage`, recommends a learning path, shows path progress, and marks the first incomplete
   lesson as the next step. `/learn/[slug]/` includes a local "mark lesson complete" control that
   writes the same progress key. Clearing browser data resets progress.
