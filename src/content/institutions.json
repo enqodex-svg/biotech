@@ -1,0 +1,50 @@
+[
+  {
+    "name": "National Institutes of Health (NIH)",
+    "focus": "Biomedical research, clinical trials, and public health",
+    "country": "United States",
+    "url": "https://www.nih.gov"
+  },
+  {
+    "name": "Wellcome Sanger Institute",
+    "focus": "Genomics, genome variation, and molecular biology",
+    "country": "United Kingdom",
+    "url": "https://www.sanger.ac.uk"
+  },
+  {
+    "name": "Broad Institute",
+    "focus": "Genomics, computational biology, and disease research",
+    "country": "United States",
+    "url": "https://www.broadinstitute.org"
+  },
+  {
+    "name": "Salk Institute for Biological Studies",
+    "focus": "Molecular, cellular, and neuroscience research",
+    "country": "United States",
+    "url": "https://www.salk.edu"
+  },
+  {
+    "name": "Max Planck Society",
+    "focus": "Basic research across the natural and life sciences",
+    "country": "Germany",
+    "url": "https://www.mpg.de"
+  },
+  {
+    "name": "Cold Spring Harbor Laboratory",
+    "focus": "Genetics, genomics, and cancer biology",
+    "country": "United States",
+    "url": "https://www.cshl.edu"
+  },
+  {
+    "name": "Instituto Gulbenkian de Ciência",
+    "focus": "Cell biology, developmental biology, and molecular research",
+    "country": "Portugal",
+    "url": "https://gulbenkian.pt"
+  },
+  {
+    "name": "Clinical Trials Registry: ClinicalTrials.gov",
+    "focus": "Registry and results information for clinical studies",
+    "country": "United States",
+    "url": "https://clinicaltrials.gov"
+  }
+]

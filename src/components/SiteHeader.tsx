@@ -12,6 +12,7 @@ const links = [
   { href: "/simulations/", label: "Simulations" },
   { href: "/anatomy/", label: "Anatomy" },
   { href: "/search/", label: "Search" },
+  { href: "/platform/", label: "Platform" },
 ];
 
 export function SiteHeader() {

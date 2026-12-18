@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "foundations",
+    "title": "Foundations of biology",
+    "goal": "Build core vocabulary and mechanisms",
+    "level": "Beginner",
+    "lessons": ["cell-biology", "dna-rna-protein", "aging-science"]
+  },
+  {
+    "slug": "genomics-tools",
+    "title": "Genetics and editing tools",
+    "goal": "Understand inheritance, gene regulation, and CRISPR",
+    "level": "Intermediate",
+    "lessons": ["genetics-crispr", "epigenetics", "bioinformatics-ai"]
+  },
+  {
+    "slug": "regeneration",
+    "title": "Regeneration and stem cells",
+    "goal": "Explore differentiation, repair, and regenerative medicine",
+    "level": "Intermediate",
+    "lessons": ["stem-cells", "regenerative-medicine", "aging-science"]
+  },
+  {
+    "slug": "aging-evidence",
+    "title": "Aging and evidence",
+    "goal": "Evaluate longevity claims and research evidence",
+    "level": "Advanced",
+    "lessons": ["aging-science", "bioinformatics-ai", "synthetic-biology"]
+  }
+]

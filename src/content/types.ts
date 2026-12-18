@@ -116,3 +116,24 @@ export interface KnowledgeGraph {
   nodes: GraphNode[];
   edges: GraphEdge[];
 }
+export interface HistoryEvent {
+  year: string;
+  title: string;
+  event: string;
+  evidence: EvidenceLevel;
+}
+
+export interface LearningPath {
+  slug: string;
+  title: string;
+  goal: string;
+  level: string;
+  lessons: string[];
+}
+
+export interface Institution {
+  name: string;
+  focus: string;
+  country: string;
+  url: string;
+}
