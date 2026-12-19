@@ -1,50 +1,27 @@
 {
-  "generated_at": "2026-12-18T09:10:01+00:00",
-  "run_id": "20261218T090932Z",
-  "count": 7,
+  "generated_at": "2026-12-19T08:52:08+00:00",
+  "run_id": "20261219T085150Z",
+  "count": 5,
   "studies": [
     {
-      "nctId": "NCT07144293",
-      "title": "Improving Physical Ability and Cellular Senescence Elimination in HIV",
-      "status": "COMPLETED",
+      "nctId": "NCT04685590",
+      "title": "Senolytic Therapy to Modulate the Progression of Alzheimer's Disease (SToMP-AD) Study",
+      "status": "ACTIVE_NOT_RECRUITING",
       "phase": "PHASE2",
       "conditions": [
-        "HIV",
-        "Frailty",
-        "Prefrail",
-        "Aging Problems"
+        "Alzheimer Disease, Early Onset",
+        "Mild Cognitive Impairment"
       ],
       "interventions": [
-        "Dasatinib",
-        "Quercetin",
-        "Placebo - Dasatinib",
-        "Placebo - Quercetin"
+        "Dasatinib + Quercetin",
+        "Placebo Capsules"
       ],
-      "enrollment": 82,
-      "startDate": "2025-12-04",
+      "enrollment": 48,
+      "startDate": "2021-12-22",
       "studyType": "INTERVENTIONAL",
-      "url": "https://clinicaltrials.gov/study/NCT07144293",
+      "url": "https://clinicaltrials.gov/study/NCT04685590",
       "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-18",
-      "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
-    },
-    {
-      "nctId": "NCT07270120",
-      "title": "Senolytics for Secondary Progressive MS",
-      "status": "NOT_YET_RECRUITING",
-      "phase": "PHASE1",
-      "conditions": [
-        "Multiple Sclerosis (MS) Secondary Progressive"
-      ],
-      "interventions": [
-        "Dasatinib and quercetin"
-      ],
-      "enrollment": 30,
-      "startDate": "2026-01-15",
-      "studyType": "INTERVENTIONAL",
-      "url": "https://clinicaltrials.gov/study/NCT07270120",
-      "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-18",
+      "snapshotDate": "2026-12-19",
       "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
     },
     {
@@ -63,99 +40,69 @@
       "studyType": "INTERVENTIONAL",
       "url": "https://clinicaltrials.gov/study/NCT06953518",
       "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-18",
+      "snapshotDate": "2026-12-19",
       "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
     },
     {
-      "nctId": "NCT07637487",
-      "title": "Tocotrienol Supplementa as A Senolytic Agent in Middle-aged Adults",
-      "status": "RECRUITING",
-      "phase": "NA",
-      "conditions": [
-        "Healthy"
-      ],
-      "interventions": [
-        "Treatment",
-        "Placebo"
-      ],
-      "enrollment": 220,
-      "startDate": "2023-10-31",
-      "studyType": "INTERVENTIONAL",
-      "url": "https://clinicaltrials.gov/study/NCT07637487",
-      "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-18",
-      "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
-    },
-    {
-      "nctId": "NCT06399809",
-      "title": "Fisetin to Reduce Senescence and Mobility Impairment in PAD",
-      "status": "RECRUITING",
+      "nctId": "NCT02848131",
+      "title": "Senescence in Chronic Kidney Disease",
+      "status": "ENROLLING_BY_INVITATION",
       "phase": "PHASE2",
       "conditions": [
-        "Peripheral Arterial Disease",
-        "Aging",
-        "Peripheral Vascular Diseases",
-        "Walking, Difficulty",
-        "Claudication"
+        "Chronic Kidney Disease"
       ],
       "interventions": [
-        "Fisetin",
-        "Placebo"
+        "Group 2: Dasatinib",
+        "Group 2: Quercetin"
       ],
-      "enrollment": 34,
-      "startDate": "2024-09-30",
+      "enrollment": 30,
+      "startDate": "2016-07",
       "studyType": "INTERVENTIONAL",
-      "url": "https://clinicaltrials.gov/study/NCT06399809",
+      "url": "https://clinicaltrials.gov/study/NCT02848131",
       "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-18",
+      "snapshotDate": "2026-12-19",
       "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
     },
     {
-      "nctId": "NCT04058678",
-      "title": "Effects of Telomerase Reactivation With Danazol in Ovarian Function.",
+      "nctId": "NCT02299245",
+      "title": "Rosuvastatin Effect on Telomere-telomerase System in ACS",
+      "status": "UNKNOWN",
+      "phase": "PHASE4",
+      "conditions": [
+        "Telomere Shortening",
+        "Telomere Length, Mean Leukocyte",
+        "22q Telomere Deletion Syndrome"
+      ],
+      "interventions": [
+        "rosuvastatin"
+      ],
+      "enrollment": 400,
+      "startDate": "2014-10",
+      "studyType": "INTERVENTIONAL",
+      "url": "https://clinicaltrials.gov/study/NCT02299245",
+      "source": "ClinicalTrials.gov",
+      "snapshotDate": "2026-12-19",
+      "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
+    },
+    {
+      "nctId": "NCT00509457",
+      "title": "GV 1001 Immunotherapy in Patients With Non-small Cell Lung Cancer (NSCLC)",
       "status": "COMPLETED",
       "phase": "NA",
       "conditions": [
-        "Ovarian Reserve"
+        "Carcinoma, Non-Small-Cell Lung"
       ],
       "interventions": [
-        "Danazol/Placebo",
-        "Without intervention"
+        "GV 1001 Telomerase peptide"
       ],
-      "enrollment": 19,
-      "startDate": "2020-01-30",
+      "enrollment": 20,
+      "startDate": "2006-11",
       "studyType": "INTERVENTIONAL",
-      "url": "https://clinicaltrials.gov/study/NCT04058678",
+      "url": "https://clinicaltrials.gov/study/NCT00509457",
       "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-18",
-      "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
-    },
-    {
-      "nctId": "NCT00079157",
-      "title": "Vaccine Plus Montanide ISA-51 and Sargramostim in Treating Patients With Stage IV Breast Cancer",
-      "status": "COMPLETED",
-      "phase": "PHASE1",
-      "conditions": [
-        "Breast Cancer"
-      ],
-      "interventions": [
-        "incomplete Freund's adjuvant",
-        "sargramostim",
-        "telomerase: 540-548 peptide vaccine"
-      ],
-      "enrollment": 28,
-      "startDate": "2004-02",
-      "studyType": "INTERVENTIONAL",
-      "url": "https://clinicaltrials.gov/study/NCT00079157",
-      "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-18",
+      "snapshotDate": "2026-12-19",
       "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
     }
   ],
-  "errors": [
-    "senolytics: HTTPError: HTTP Error 503: ",
-    "telomeres: HTTPError: HTTP Error 503: ",
-    "partial-reprogramming: HTTPError: HTTP Error 503: ",
-    "dna-repair: HTTPError: HTTP Error 503: "
-  ]
+  "errors": []
 }
