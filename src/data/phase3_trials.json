@@ -1,8 +1,46 @@
 {
-  "generated_at": "2026-12-21T10:00:37+00:00",
-  "run_id": "20261221T100010Z",
-  "count": 5,
+  "generated_at": "2026-12-22T09:47:24+00:00",
+  "run_id": "20261222T094715Z",
+  "count": 8,
   "studies": [
+    {
+      "nctId": "NCT06953518",
+      "title": "An Open-Label Pilot Study of Qualia Senolytic Supplementation for the Attenuation of Systemic Inflammatory Cytokines",
+      "status": "NOT_YET_RECRUITING",
+      "phase": "NA",
+      "conditions": [
+        "Inflammation"
+      ],
+      "interventions": [
+        "Qualia Senolytic"
+      ],
+      "enrollment": 40,
+      "startDate": "2025-05-12",
+      "studyType": "INTERVENTIONAL",
+      "url": "https://clinicaltrials.gov/study/NCT06953518",
+      "source": "ClinicalTrials.gov",
+      "snapshotDate": "2026-12-22",
+      "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
+    },
+    {
+      "nctId": "NCT07275359",
+      "title": "Investigating Senolytic Properties in Pulmonary Rehabilitation and Metformin in COPD Exacerbations",
+      "status": "NOT_YET_RECRUITING",
+      "phase": "PHASE1",
+      "conditions": [
+        "Chronic Obstructive Pulmonary Disease (COPD)"
+      ],
+      "interventions": [
+        "Metformin"
+      ],
+      "enrollment": 45,
+      "startDate": "2027-02-01",
+      "studyType": "INTERVENTIONAL",
+      "url": "https://clinicaltrials.gov/study/NCT07275359",
+      "source": "ClinicalTrials.gov",
+      "snapshotDate": "2026-12-22",
+      "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
+    },
     {
       "nctId": "NCT04685590",
       "title": "Senolytic Therapy to Modulate the Progression of Alzheimer's Disease (SToMP-AD) Study",
@@ -21,86 +59,108 @@
       "studyType": "INTERVENTIONAL",
       "url": "https://clinicaltrials.gov/study/NCT04685590",
       "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-21",
+      "snapshotDate": "2026-12-22",
       "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
     },
     {
-      "nctId": "NCT06953518",
-      "title": "An Open-Label Pilot Study of Qualia Senolytic Supplementation for the Attenuation of Systemic Inflammatory Cytokines",
-      "status": "NOT_YET_RECRUITING",
-      "phase": "NA",
-      "conditions": [
-        "Inflammation"
-      ],
-      "interventions": [
-        "Qualia Senolytic"
-      ],
-      "enrollment": 40,
-      "startDate": "2025-05-12",
-      "studyType": "INTERVENTIONAL",
-      "url": "https://clinicaltrials.gov/study/NCT06953518",
-      "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-21",
-      "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
-    },
-    {
-      "nctId": "NCT02848131",
-      "title": "Senescence in Chronic Kidney Disease",
-      "status": "ENROLLING_BY_INVITATION",
-      "phase": "PHASE2",
-      "conditions": [
-        "Chronic Kidney Disease"
-      ],
-      "interventions": [
-        "Group 2: Dasatinib",
-        "Group 2: Quercetin"
-      ],
-      "enrollment": 30,
-      "startDate": "2016-07",
-      "studyType": "INTERVENTIONAL",
-      "url": "https://clinicaltrials.gov/study/NCT02848131",
-      "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-21",
-      "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
-    },
-    {
-      "nctId": "NCT02299245",
-      "title": "Rosuvastatin Effect on Telomere-telomerase System in ACS",
+      "nctId": "NCT05025956",
+      "title": "Senolytic Agent Improve the Benefit of Platelet-Rich Plasma and Losartan",
       "status": "UNKNOWN",
-      "phase": "PHASE4",
+      "phase": "PHASE1, PHASE2",
       "conditions": [
-        "Telomere Shortening",
-        "Telomere Length, Mean Leukocyte",
-        "22q Telomere Deletion Syndrome"
+        "Femoroacetabular Impingement"
       ],
       "interventions": [
-        "rosuvastatin"
+        "Fisetin",
+        "Placebo"
       ],
-      "enrollment": 400,
-      "startDate": "2014-10",
+      "enrollment": 68,
+      "startDate": "2021-10-24",
       "studyType": "INTERVENTIONAL",
-      "url": "https://clinicaltrials.gov/study/NCT02299245",
+      "url": "https://clinicaltrials.gov/study/NCT05025956",
       "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-21",
+      "snapshotDate": "2026-12-22",
       "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
     },
     {
-      "nctId": "NCT00509457",
-      "title": "GV 1001 Immunotherapy in Patients With Non-small Cell Lung Cancer (NSCLC)",
-      "status": "COMPLETED",
-      "phase": "NA",
+      "nctId": "NCT04815902",
+      "title": "Use of Senolytic and Anti-Fibrotic Agents to Improve the Beneficial Effect of Bone Marrow Stem Cells for Osteoarthritis",
+      "status": "UNKNOWN",
+      "phase": "PHASE1, PHASE2",
       "conditions": [
-        "Carcinoma, Non-Small-Cell Lung"
+        "Osteoarthritis, Knee"
       ],
       "interventions": [
-        "GV 1001 Telomerase peptide"
+        "Fisetin",
+        "Losartan",
+        "Placebo - Losartan",
+        "Placebo Fisetin"
       ],
-      "enrollment": 20,
-      "startDate": "2006-11",
+      "enrollment": 100,
+      "startDate": "2021-05-18",
       "studyType": "INTERVENTIONAL",
-      "url": "https://clinicaltrials.gov/study/NCT00509457",
+      "url": "https://clinicaltrials.gov/study/NCT04815902",
       "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-21",
+      "snapshotDate": "2026-12-22",
+      "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
+    },
+    {
+      "nctId": "NCT01753674",
+      "title": "The Effects of the Telomerase Activator TA-65 on Insulin Resistance, Inflammation, and Metabolic Syndrome",
+      "status": "TERMINATED",
+      "phase": "PHASE1",
+      "conditions": [
+        "Metabolic Syndrome",
+        "Insulin Resistance"
+      ],
+      "interventions": [
+        "TA-65",
+        "Placebo"
+      ],
+      "enrollment": 13,
+      "startDate": "2013-01",
+      "studyType": "INTERVENTIONAL",
+      "url": "https://clinicaltrials.gov/study/NCT01753674",
+      "source": "ClinicalTrials.gov",
+      "snapshotDate": "2026-12-22",
+      "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
+    },
+    {
+      "nctId": "NCT07849166",
+      "title": "BRCC36 and Telomerase Levels in Women With Polycystic Ovary Syndrome",
+      "status": "COMPLETED",
+      "phase": "",
+      "conditions": [
+        "Polycystic Ovarian Syndrome (PCOS)"
+      ],
+      "interventions": [],
+      "enrollment": 60,
+      "startDate": "2024-02-20",
+      "studyType": "OBSERVATIONAL",
+      "url": "https://clinicaltrials.gov/study/NCT07849166",
+      "source": "ClinicalTrials.gov",
+      "snapshotDate": "2026-12-22",
+      "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
+    },
+    {
+      "nctId": "NCT00079157",
+      "title": "Vaccine Plus Montanide ISA-51 and Sargramostim in Treating Patients With Stage IV Breast Cancer",
+      "status": "COMPLETED",
+      "phase": "PHASE1",
+      "conditions": [
+        "Breast Cancer"
+      ],
+      "interventions": [
+        "incomplete Freund's adjuvant",
+        "sargramostim",
+        "telomerase: 540-548 peptide vaccine"
+      ],
+      "enrollment": 28,
+      "startDate": "2004-02",
+      "studyType": "INTERVENTIONAL",
+      "url": "https://clinicaltrials.gov/study/NCT00079157",
+      "source": "ClinicalTrials.gov",
+      "snapshotDate": "2026-12-22",
       "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
     }
   ],
