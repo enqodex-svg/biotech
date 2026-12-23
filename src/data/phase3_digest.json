@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T09:47:24+00:00",
-  "count": 15,
+  "generated_at": "2026-12-23T09:29:39+00:00",
+  "count": 16,
   "items": [
     {
       "id": "df960633d31641",
@@ -329,6 +329,28 @@
       "relevance_query": "TITLE=\"telomere\" AND HAS_ABSTRACT:Y",
       "published_at": "2026-12-15",
       "reviewed_at": "2026-12-19T08:52:08+00:00",
+      "reviewed_by": "auto-pipeline",
+      "review_note": "Auto-approved by scheduled workflow at owner request"
+    },
+    {
+      "id": "6a72240d6b7966",
+      "title": "Dynamic root phenotyping reveals a soil bacterium that couples auxin reprogramming with volatile nematicidal activity",
+      "source": "Europe PMC",
+      "source_type": "preprint",
+      "peer_review_status": "not_peer_reviewed",
+      "date": "2026-12-15",
+      "doi": "10.21203/rs.3.rs-11126266/v1",
+      "pmid": "",
+      "url": "https://doi.org/10.21203/rs.3.rs-11126266/v1",
+      "summary": "Abstract Root-knot nematodes (RKNs) cause major crop losses, yet the early belowground responses that shape biological control remain difficult to resolve in soil. This limitation has hindered the discovery of protective rhizobacteria and obscured how microbial antagonism is integrated with host defence. Here we combined non-invasive rhizobox phenotyping with microbiome screening, transcriptomics, hormone profiling, virus-induced gene silencing, GC-MS and field validation to dissect suppression of Meloidogyne incognita in tomato.",
+      "summary_method": "abstract_extract",
+      "verification_status": "source_metadata_checked_abstract_available",
+      "review_status": "approved",
+      "evidence_label": "unreviewed",
+      "category": "partial-reprogramming",
+      "relevance_query": "TITLE=\"reprogramming\" AND HAS_ABSTRACT:Y",
+      "published_at": "2026-12-15",
+      "reviewed_at": "2026-12-23T09:29:39+00:00",
       "reviewed_by": "auto-pipeline",
       "review_note": "Auto-approved by scheduled workflow at owner request"
     }
