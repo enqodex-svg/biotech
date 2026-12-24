@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-18T08:40:05+00:00",
-  "count": 16,
+  "count": 17,
   "items": [
     {
       "id": "df960633d31641",
@@ -351,6 +351,28 @@
       "relevance_query": "TITLE=\"reprogramming\" AND HAS_ABSTRACT:Y",
       "published_at": "2026-12-15",
       "reviewed_at": "2026-12-23T09:29:39+00:00",
+      "reviewed_by": "auto-pipeline",
+      "review_note": "Auto-approved by scheduled workflow at owner request"
+    },
+    {
+      "id": "e6d3f0ea93147b",
+      "title": "Programmable tetrahedral DNA nanoplatform integrates molecular logic and redox- responsive therapy to suppress ovarian tumor regrowth",
+      "source": "Europe PMC",
+      "source_type": "preprint",
+      "peer_review_status": "not_peer_reviewed",
+      "date": "2026-12-15",
+      "doi": "10.21203/rs.3.rs-11898069/v1",
+      "pmid": "",
+      "url": "https://doi.org/10.21203/rs.3.rs-11898069/v1",
+      "summary": "Abstract Background: Postoperative regrowth and DNA-repair-associated therapeutic resistance remain major challenges in ovarian cancer. Integrating molecular recognition with complementary tumor-cell killing mechanisms within a programmable nanostructure may improve the control of residual disease. Results: We engineered FDAL-RON-tFNA, a tetrahedral DNA nanoplatform combining folate-assisted targeting, a CA125/HE4-dependent AND-logic fluorescence reporter, RAD51-targeting siRNA, and disulfide-linked olaparib- and nigericin-bearing modules.",
+      "summary_method": "abstract_extract",
+      "verification_status": "source_metadata_checked_abstract_available",
+      "review_status": "approved",
+      "evidence_label": "unreviewed",
+      "category": "dna-repair",
+      "relevance_query": "TITLE=\"DNA repair\" AND HAS_ABSTRACT:Y",
+      "published_at": "2026-12-15",
+      "reviewed_at": "2026-12-24T09:46:31+00:00",
       "reviewed_by": "auto-pipeline",
       "review_note": "Auto-approved by scheduled workflow at owner request"
     }
