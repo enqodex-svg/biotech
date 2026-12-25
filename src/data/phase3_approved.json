@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-18T08:40:05+00:00",
-  "count": 17,
+  "count": 18,
   "items": [
     {
       "id": "df960633d31641",
@@ -373,6 +373,28 @@
       "relevance_query": "TITLE=\"DNA repair\" AND HAS_ABSTRACT:Y",
       "published_at": "2026-12-15",
       "reviewed_at": "2026-12-24T09:46:31+00:00",
+      "reviewed_by": "auto-pipeline",
+      "review_note": "Auto-approved by scheduled workflow at owner request"
+    },
+    {
+      "id": "688b083f91e53d",
+      "title": "DNA-Repair Gene Mutations in Prostate Cancer: Association with Gleason Score, Pathological Stage, and Survival in 498 Tumors from The Cancer Genome Atlas",
+      "source": "Europe PMC",
+      "source_type": "preprint",
+      "peer_review_status": "not_peer_reviewed",
+      "date": "2026-12-17",
+      "doi": "10.21203/rs.3.rs-12136471/v1",
+      "pmid": "",
+      "url": "https://doi.org/10.21203/rs.3.rs-12136471/v1",
+      "summary": "Abstract Background. Inherited mutations in DNA-repair genes, especially BRCA2 , are associated with aggressive prostate cancer, and homologous-recombination defects can make tumors sensitive to PARP inhibitors. Whether somatic mutations in these genes, as recorded in a public primary-tumor cohort, track with disease severity and survival is less clear.",
+      "summary_method": "abstract_extract",
+      "verification_status": "source_metadata_checked_abstract_available",
+      "review_status": "approved",
+      "evidence_label": "unreviewed",
+      "category": "dna-repair",
+      "relevance_query": "TITLE=\"DNA repair\" AND HAS_ABSTRACT:Y",
+      "published_at": "2026-12-17",
+      "reviewed_at": "2026-12-25T09:49:24+00:00",
       "reviewed_by": "auto-pipeline",
       "review_note": "Auto-approved by scheduled workflow at owner request"
     }
