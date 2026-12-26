@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T09:49:24+00:00",
-  "count": 18,
+  "generated_at": "2026-12-26T09:21:52+00:00",
+  "count": 19,
   "items": [
     {
       "id": "df960633d31641",
@@ -395,6 +395,28 @@
       "relevance_query": "TITLE=\"DNA repair\" AND HAS_ABSTRACT:Y",
       "published_at": "2026-12-17",
       "reviewed_at": "2026-12-25T09:49:24+00:00",
+      "reviewed_by": "auto-pipeline",
+      "review_note": "Auto-approved by scheduled workflow at owner request"
+    },
+    {
+      "id": "226fd8a298e11e",
+      "title": "SMAD4-deficient Gallbladder Cancer Cells Promote Cachexia via Reprogramming and Activating ITGAV+ Plasma Cells",
+      "source": "Europe PMC",
+      "source_type": "preprint",
+      "peer_review_status": "not_peer_reviewed",
+      "date": "2026-12-17",
+      "doi": "10.21203/rs.3.rs-11877629/v1",
+      "pmid": "",
+      "url": "https://doi.org/10.21203/rs.3.rs-11877629/v1",
+      "summary": "Abstract Abstract Background: Cancer-associated cachexia (CAC) contributes substantially to impaired treatment tolerance and poor survival across malignancies. Emerging study indicates tumor-initiated immune reprogramming as the vital driver for CAC pathogenesis. However, the tumor genomic alterations and immune mechanisms underlying this process remain undetermined.",
+      "summary_method": "abstract_extract",
+      "verification_status": "source_metadata_checked_abstract_available",
+      "review_status": "approved",
+      "evidence_label": "unreviewed",
+      "category": "partial-reprogramming",
+      "relevance_query": "TITLE=\"reprogramming\" AND HAS_ABSTRACT:Y",
+      "published_at": "2026-12-17",
+      "reviewed_at": "2026-12-26T09:21:52+00:00",
       "reviewed_by": "auto-pipeline",
       "review_note": "Auto-approved by scheduled workflow at owner request"
     }
