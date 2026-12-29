@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T10:46:09+00:00",
-  "run_id": "20261228T104603Z",
+  "generated_at": "2026-12-29T10:22:28+00:00",
+  "run_id": "20261229T102216Z",
   "count": 15,
   "items": [
     {
@@ -270,22 +270,22 @@
       "published_at": "2026-12-15"
     },
     {
-      "id": "226fd8a298e11e",
-      "title": "SMAD4-deficient Gallbladder Cancer Cells Promote Cachexia via Reprogramming and Activating ITGAV+ Plasma Cells",
+      "id": "688b083f91e53d",
+      "title": "DNA-Repair Gene Mutations in Prostate Cancer: Association with Gleason Score, Pathological Stage, and Survival in 498 Tumors from The Cancer Genome Atlas",
       "source": "Europe PMC",
       "source_type": "preprint",
       "peer_review_status": "not_peer_reviewed",
       "date": "2026-12-17",
-      "doi": "10.21203/rs.3.rs-11877629/v1",
+      "doi": "10.21203/rs.3.rs-12136471/v1",
       "pmid": "",
-      "url": "https://doi.org/10.21203/rs.3.rs-11877629/v1",
-      "summary": "Abstract Abstract Background: Cancer-associated cachexia (CAC) contributes substantially to impaired treatment tolerance and poor survival across malignancies. Emerging study indicates tumor-initiated immune reprogramming as the vital driver for CAC pathogenesis. However, the tumor genomic alterations and immune mechanisms underlying this process remain undetermined.",
+      "url": "https://doi.org/10.21203/rs.3.rs-12136471/v1",
+      "summary": "Abstract Background. Inherited mutations in DNA-repair genes, especially BRCA2 , are associated with aggressive prostate cancer, and homologous-recombination defects can make tumors sensitive to PARP inhibitors. Whether somatic mutations in these genes, as recorded in a public primary-tumor cohort, track with disease severity and survival is less clear.",
       "summary_method": "abstract_extract",
       "verification_status": "source_metadata_checked_abstract_available",
       "review_status": "pending",
       "evidence_label": "unreviewed",
-      "category": "partial-reprogramming",
-      "relevance_query": "TITLE=\"reprogramming\" AND HAS_ABSTRACT:Y",
+      "category": "dna-repair",
+      "relevance_query": "TITLE=\"DNA repair\" AND HAS_ABSTRACT:Y",
       "published_at": "2026-12-17"
     }
   ],
