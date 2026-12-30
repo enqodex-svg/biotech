@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T10:22:28+00:00",
-  "run_id": "20261229T102216Z",
-  "count": 7,
+  "generated_at": "2026-12-30T10:13:50+00:00",
+  "run_id": "20261230T101339Z",
+  "count": 6,
   "studies": [
     {
       "nctId": "NCT04815902",
@@ -22,7 +22,27 @@
       "studyType": "INTERVENTIONAL",
       "url": "https://clinicaltrials.gov/study/NCT04815902",
       "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-29",
+      "snapshotDate": "2026-12-30",
+      "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
+    },
+    {
+      "nctId": "NCT04210986",
+      "title": "Senolytic Drugs Attenuate Osteoarthritis-Related Articular Cartilage Degeneration: A Clinical Trial",
+      "status": "COMPLETED",
+      "phase": "PHASE1, PHASE2",
+      "conditions": [
+        "Osteoarthritis, Knee"
+      ],
+      "interventions": [
+        "Fisetin",
+        "Placebo oral capsule"
+      ],
+      "enrollment": 75,
+      "startDate": "2020-01-06",
+      "studyType": "INTERVENTIONAL",
+      "url": "https://clinicaltrials.gov/study/NCT04210986",
+      "source": "ClinicalTrials.gov",
+      "snapshotDate": "2026-12-30",
       "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
     },
     {
@@ -41,105 +61,65 @@
       "studyType": "INTERVENTIONAL",
       "url": "https://clinicaltrials.gov/study/NCT07275359",
       "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-29",
+      "snapshotDate": "2026-12-30",
       "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
     },
     {
-      "nctId": "NCT07637487",
-      "title": "Tocotrienol Supplementa as A Senolytic Agent in Middle-aged Adults",
-      "status": "RECRUITING",
-      "phase": "NA",
+      "nctId": "NCT05025956",
+      "title": "Senolytic Agent Improve the Benefit of Platelet-Rich Plasma and Losartan",
+      "status": "UNKNOWN",
+      "phase": "PHASE1, PHASE2",
       "conditions": [
-        "Healthy"
+        "Femoroacetabular Impingement"
       ],
       "interventions": [
-        "Treatment",
+        "Fisetin",
         "Placebo"
       ],
-      "enrollment": 220,
-      "startDate": "2023-10-31",
+      "enrollment": 68,
+      "startDate": "2021-10-24",
       "studyType": "INTERVENTIONAL",
-      "url": "https://clinicaltrials.gov/study/NCT07637487",
+      "url": "https://clinicaltrials.gov/study/NCT05025956",
       "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-29",
+      "snapshotDate": "2026-12-30",
       "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
     },
     {
-      "nctId": "NCT07270120",
-      "title": "Senolytics for Secondary Progressive MS",
-      "status": "NOT_YET_RECRUITING",
-      "phase": "PHASE1",
+      "nctId": "NCT01903655",
+      "title": "Study of the Telomere-telomerase System and the Expression of Candidate Genes in the Leukocytes of Patients With Depressive Disorder: Search for Peripheral Markers of Somatic Stress",
+      "status": "COMPLETED",
+      "phase": "NA",
       "conditions": [
-        "Multiple Sclerosis (MS) Secondary Progressive"
+        "Depressive Disorder"
       ],
       "interventions": [
-        "Dasatinib and quercetin"
+        "telomere length"
       ],
-      "enrollment": 30,
-      "startDate": "2026-01-15",
+      "enrollment": 300,
+      "startDate": "2010-04",
       "studyType": "INTERVENTIONAL",
-      "url": "https://clinicaltrials.gov/study/NCT07270120",
+      "url": "https://clinicaltrials.gov/study/NCT01903655",
       "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-29",
+      "snapshotDate": "2026-12-30",
       "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
     },
     {
-      "nctId": "NCT02848131",
-      "title": "Senescence in Chronic Kidney Disease",
-      "status": "ENROLLING_BY_INVITATION",
-      "phase": "PHASE2",
-      "conditions": [
-        "Chronic Kidney Disease"
-      ],
-      "interventions": [
-        "Group 2: Dasatinib",
-        "Group 2: Quercetin"
-      ],
-      "enrollment": 30,
-      "startDate": "2016-07",
-      "studyType": "INTERVENTIONAL",
-      "url": "https://clinicaltrials.gov/study/NCT02848131",
-      "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-29",
-      "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
-    },
-    {
-      "nctId": "NCT01579188",
-      "title": "Study of the Telomerase Vaccine GV1001 to Treat Patients With Inoperable Stage III Non-small Cell Lung Cancer",
+      "nctId": "NCT02126033",
+      "title": "Telomeres Parameters in Celiac Disease",
       "status": "UNKNOWN",
-      "phase": "PHASE3",
+      "phase": "NA",
       "conditions": [
-        "Inoperable Stage III Non-small Cell Lung Cancer"
+        "Celiac Disease"
       ],
       "interventions": [
-        "GV1001",
-        "normal saline"
+        "take blood samples"
       ],
-      "enrollment": 600,
-      "startDate": "2012-05",
+      "enrollment": 40,
+      "startDate": "",
       "studyType": "INTERVENTIONAL",
-      "url": "https://clinicaltrials.gov/study/NCT01579188",
+      "url": "https://clinicaltrials.gov/study/NCT02126033",
       "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-29",
-      "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
-    },
-    {
-      "nctId": "NCT03265717",
-      "title": "DNA Plasmid Encoding a Modified Human Telomerase Reverse Transcriptase (hTERT), Invac-1 in Chronic Lymphocytic Leukemia",
-      "status": "TERMINATED",
-      "phase": "PHASE2",
-      "conditions": [
-        "Leukemia, Lymphocytic, Chronic, B-Cell"
-      ],
-      "interventions": [
-        "INVAC-1"
-      ],
-      "enrollment": 26,
-      "startDate": "2018-07-25",
-      "studyType": "INTERVENTIONAL",
-      "url": "https://clinicaltrials.gov/study/NCT03265717",
-      "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-29",
+      "snapshotDate": "2026-12-30",
       "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
     }
   ],
