@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T10:06:21+00:00",
-  "run_id": "20261231T100613Z",
+  "generated_at": "2027-01-01T10:37:03+00:00",
+  "run_id": "20270101T103657Z",
   "count": 6,
   "studies": [
     {
@@ -22,7 +22,7 @@
       "studyType": "INTERVENTIONAL",
       "url": "https://clinicaltrials.gov/study/NCT04815902",
       "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-31",
+      "snapshotDate": "2027-01-01",
       "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
     },
     {
@@ -42,7 +42,7 @@
       "studyType": "INTERVENTIONAL",
       "url": "https://clinicaltrials.gov/study/NCT04210986",
       "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-31",
+      "snapshotDate": "2027-01-01",
       "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
     },
     {
@@ -61,7 +61,7 @@
       "studyType": "INTERVENTIONAL",
       "url": "https://clinicaltrials.gov/study/NCT07275359",
       "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-31",
+      "snapshotDate": "2027-01-01",
       "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
     },
     {
@@ -81,7 +81,7 @@
       "studyType": "INTERVENTIONAL",
       "url": "https://clinicaltrials.gov/study/NCT05025956",
       "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-31",
+      "snapshotDate": "2027-01-01",
       "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
     },
     {
@@ -100,7 +100,7 @@
       "studyType": "INTERVENTIONAL",
       "url": "https://clinicaltrials.gov/study/NCT01903655",
       "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-31",
+      "snapshotDate": "2027-01-01",
       "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
     },
     {
@@ -119,7 +119,7 @@
       "studyType": "INTERVENTIONAL",
       "url": "https://clinicaltrials.gov/study/NCT02126033",
       "source": "ClinicalTrials.gov",
-      "snapshotDate": "2026-12-31",
+      "snapshotDate": "2027-01-01",
       "note": "Registry snapshot, not a recommendation. Verify eligibility and status with the registry and a clinical team."
     }
   ],
