@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T10:37:03+00:00",
-  "run_id": "20270101T103657Z",
+  "generated_at": "2027-01-02T09:51:19+00:00",
+  "run_id": "20270102T095109Z",
   "count": 15,
   "items": [
     {
@@ -78,25 +78,6 @@
       "category": "senolytics",
       "relevance_query": "TITLE=\"senolytic\" AND HAS_ABSTRACT:Y",
       "published_at": "2026-08-20"
-    },
-    {
-      "id": "6dd3b68806566f",
-      "title": "Sociocultural stress and SLC6A4 gene polymorphism contribute to telomere shortening in depression",
-      "source": "Europe PMC",
-      "source_type": "preprint",
-      "peer_review_status": "not_peer_reviewed",
-      "date": "2026-11-03",
-      "doi": "10.21203/rs.3.rs-11303264/v1",
-      "pmid": "",
-      "url": "https://doi.org/10.21203/rs.3.rs-11303264/v1",
-      "summary": "Abstract Telomeres shorten due to environmental and psychological stress. Psychiatric disorders, especially those triggered by stress, can alter telomere length. Genetic factors associated with depression vary across cultures and environments.",
-      "summary_method": "abstract_extract",
-      "verification_status": "source_metadata_checked_abstract_available",
-      "review_status": "pending",
-      "evidence_label": "unreviewed",
-      "category": "telomeres",
-      "relevance_query": "TITLE=\"telomere\" AND HAS_ABSTRACT:Y",
-      "published_at": "2026-11-03"
     },
     {
       "id": "90e496b0bddea9",
@@ -286,6 +267,25 @@
       "evidence_label": "unreviewed",
       "category": "partial-reprogramming",
       "relevance_query": "TITLE=\"reprogramming\" AND HAS_ABSTRACT:Y",
+      "published_at": "2026-12-17"
+    },
+    {
+      "id": "688b083f91e53d",
+      "title": "DNA-Repair Gene Mutations in Prostate Cancer: Association with Gleason Score, Pathological Stage, and Survival in 498 Tumors from The Cancer Genome Atlas",
+      "source": "Europe PMC",
+      "source_type": "preprint",
+      "peer_review_status": "not_peer_reviewed",
+      "date": "2026-12-17",
+      "doi": "10.21203/rs.3.rs-12136471/v1",
+      "pmid": "",
+      "url": "https://doi.org/10.21203/rs.3.rs-12136471/v1",
+      "summary": "Abstract Background. Inherited mutations in DNA-repair genes, especially BRCA2 , are associated with aggressive prostate cancer, and homologous-recombination defects can make tumors sensitive to PARP inhibitors. Whether somatic mutations in these genes, as recorded in a public primary-tumor cohort, track with disease severity and survival is less clear.",
+      "summary_method": "abstract_extract",
+      "verification_status": "source_metadata_checked_abstract_available",
+      "review_status": "pending",
+      "evidence_label": "unreviewed",
+      "category": "dna-repair",
+      "relevance_query": "TITLE=\"DNA repair\" AND HAS_ABSTRACT:Y",
       "published_at": "2026-12-17"
     }
   ],
